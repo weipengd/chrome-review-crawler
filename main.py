@@ -143,7 +143,9 @@ def merge_save(path, target, rows, coverage):
     temp.replace(path)
     return len(unique)
 
-async def browser_check(target, policy, review_mode=False):
+async def browser_check(target, policy, review_mode=False, limit=100, sort_by='lowest_rating'):
+    if type(limit) is not int or not 1 <= limit <= 100 or sort_by not in ('lowest_rating', 'newest'):
+        raise ValueError('invalid collection options')
     from playwright.async_api import async_playwright
     detail = f"{ORIGIN}/detail/{target}?hl=en"
     review_url = f"{ORIGIN}/detail/{target}/reviews?hl=en"
@@ -183,11 +185,12 @@ async def browser_check(target, policy, review_mode=False):
                                   "review_path_allowed":allowed,"reviews_collected":0}, ensure_ascii=False))
                 return []
             # Only use explicit UI sort, never assume a click means sorting succeeded.
-            recent = page.locator("select").filter(has=page.locator("option", has_text="Most recent"))
+            sort_label = "Most recent" if sort_by == "newest" else "Lowest rating"
+            recent = page.locator("select").filter(has=page.locator("option", has_text=sort_label))
             if await recent.count() != 1:
-                raise ValueError("newest sort not verifiable")
-            await recent.select_option(label="Most recent")
-            if await recent.locator("option:checked").inner_text() != "Most recent":
+                raise ValueError("requested sort not verifiable")
+            await recent.select_option(label=sort_label)
+            if await recent.locator("option:checked").inner_text() != sort_label:
                 raise ValueError("sort not verified")
             all_languages = page.locator("select").filter(has=page.locator("option", has_text="All languages"))
             if await all_languages.count() != 1:
@@ -203,17 +206,19 @@ async def browser_check(target, policy, review_mode=False):
                 for row in batch:
                     seen[row["review_id"]] = row
                 ordered = list(seen.values())
-                if any(a["date_iso"] < b["date_iso"] for a,b in zip(ordered, ordered[1:])):
+                if sort_by == "newest" and any(a["date_iso"] < b["date_iso"] for a,b in zip(ordered, ordered[1:])):
                     raise ValueError("newest ordering not verified")
+                if sort_by == "lowest_rating" and any(a["rating"] > b["rating"] for a,b in zip(ordered, ordered[1:])):
+                    raise ValueError("lowest rating ordering not verified")
                 low = [r for r in ordered if r["rating"] in (1,2)]
-                if len(low) >= 15:
-                    return low[:15]
+                if len(low) >= limit:
+                    return low[:limit]
                 load = page.get_by_role("button", name=re.compile(r"^(Load more|More reviews)$", re.I))
                 if await load.count() != 1 or not await load.is_visible():
                     break
                 await load.click()
                 await asyncio.sleep(3)
-            raise ValueError("fewer than 15 verified low-rating reviews; no archive update")
+            raise ValueError("requested review count not reached; no archive update")
         finally:
             await browser.close()
 
@@ -221,6 +226,8 @@ def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--target", default=EXTENSION_ID)
     p.add_argument("--reviews", action="store_true")
+    p.add_argument("--limit", type=int, choices=range(1, 101), default=100, metavar="1..100")
+    p.add_argument("--sort", choices=("lowest_rating", "newest"), default="lowest_rating")
     p.add_argument("--confirmed-source-permission", action="store_true")
     p.add_argument("--output", type=Path, default=Path("reviews_result.json"))
     args = p.parse_args()
@@ -235,9 +242,9 @@ def main():
                 raise Blocked("official review path disallowed; zero review requests")
             if not args.confirmed_source_permission:
                 raise Blocked("source reuse permission not confirmed")
-        rows = asyncio.run(asyncio.wait_for(browser_check(target, policy, args.reviews), timeout=100))
+        rows = asyncio.run(asyncio.wait_for(browser_check(target, policy, args.reviews, args.limit, args.sort), timeout=100))
         if args.reviews:
-            total = merge_save(args.output, target, rows, "bounded_15_low_ratings")
+            total = merge_save(args.output, target, rows, f"bounded_{args.limit}_{args.sort}_low_ratings")
             print(json.dumps({"state":"reviews_received","reviews_collected":len(rows),"total":total}))
         return 0
     except Blocked as exc:
