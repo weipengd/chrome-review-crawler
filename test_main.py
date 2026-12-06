@@ -2,7 +2,7 @@ import asyncio
 import tempfile
 import unittest
 from pathlib import Path
-from main import EXTENSION_ID, ORIGIN, policy_allows, normalize, merge_save, validate_id, Blocked, read_cards, browser_check
+from main import EXTENSION_ID, ORIGIN, policy_allows, normalize, merge_save, validate_id, Blocked, read_cards, browser_check, select_ordered_low_reviews
 
 POLICY = "User-agent: *\nDisallow: /detail/*/reviews\nDisallow: /detail/*/support\n"
 class ReviewTests(unittest.TestCase):
@@ -36,6 +36,23 @@ class ReviewTests(unittest.TestCase):
             validate_id("bad")
         with self.assertRaises(ValueError):
             normalize([{"rating":1,"content":"fixture","published_date":"unknown"}],EXTENSION_ID)
+    def test_top_100_preserve_order_and_dedup(self):
+        rows = normalize([{"review_id":str(i), "rating":1 if i < 60 else 2 if i < 110 else 5, "content":f"Fixture {i}. 原文", "published_date":"2026-12-01"} for i in range(120)], EXTENSION_ID, (1,2,3,4,5))
+        top = select_ordered_low_reviews(rows[:80]+rows[70:], 100, "lowest_rating")
+        self.assertEqual(len(top), 100)
+        self.assertEqual([r["review_id"] for r in top], [str(i) for i in range(100)])
+        self.assertEqual(top[-1]["content"], "Fixture 99. 原文")
+        self.assertEqual(len(select_ordered_low_reviews(rows[:20],100)),20)
+    def test_invalid_order_or_conflict(self):
+        rows = normalize([{"review_id":"x", "rating":2,"content":"Fixture","published_date":"2026-12-01"},{"review_id":"y","rating":1,"content":"Fixture","published_date":"2026-12-02"}],EXTENSION_ID)
+        with self.assertRaises(ValueError):
+            select_ordered_low_reviews(rows,100,"lowest_rating")
+        with self.assertRaises(ValueError):
+            select_ordered_low_reviews(rows,100,"newest")
+        with self.assertRaises(ValueError):
+            select_ordered_low_reviews([rows[0],dict(rows[0],content="changed")])
+        with self.assertRaises(ValueError):
+            select_ordered_low_reviews([],101)
 class BrowserTest(unittest.IsolatedAsyncioTestCase):
     async def test_browser_fixture(self):
         from playwright.async_api import async_playwright
