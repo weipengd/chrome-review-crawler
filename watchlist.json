@@ -1,0 +1,18 @@
+{
+  "seeds": [
+    "https://chromewebstore.google.com/detail/sider-ai-sidebar-with-cha/difoiogjjojoaoomphldepapgpbgkhkb",
+    "https://chromewebstore.google.com/detail/grammarly-ai-writing-assi/kbfnbcaeplbcioakkpcpgfkobkghlhen",
+    "https://chromewebstore.google.com/detail/immersive-translate-ai-we/bpoadfkcbjbfhfodiogcnhhhpibjhbnh",
+    "https://chromewebstore.google.com/detail/quillbot-ai-writing-assis/iidnbdjijdkbmajdffnidomddglmieko",
+    "https://chromewebstore.google.com/detail/deepl-translate-and-write/cofdbpoegempjloogbagkncekinflcnj",
+    "https://chromewebstore.google.com/detail/maxai/mhnlakgilnojmhinhkckjpncpbhabphi",
+    "https://chromewebstore.google.com/detail/harpa-ai-web-automation-w/eanggfilgoajaocelnaflolkadkeghjp",
+    "https://chromewebstore.google.com/detail/eye-dropper/hmdcmlfkchdmnmnmheododdhjedfccka"
+  ],
+  "discovery_pages": [
+    "https://chromewebstore.google.com/",
+    "https://chromewebstore.google.com/category/extensions",
+    "https://chromewebstore.google.com/collection/gen_ai_extensions",
+    "https://chromewebstore.google.com/collection/ai_productivity"
+  ]
+}

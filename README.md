@@ -1,16 +1,8 @@
-# Chrome Review Crawler
-Independent Python + Playwright browser implementation, based on Gemini's design. No external data provider, API key, account login, internal RPC capture, or proxy.
-
-## Run
-Python 3.12; install Playwright 1.51.0 and its Chromium on Ubuntu 24.04.
-- python -m unittest -v
-- python main.py --target hmdcmlfkchdmnmnmheododdhjedfccka
-- python main.py --target hmdcmlfkchdmnmnmheododdhjedfccka --reviews
-
-The first live command reads official robots policy and tests an allowed product detail page; it does not collect reviews. The second checks the review policy and exits nonzero if disallowed. Even if policy changes, live review collection needs independently confirmed source permission, exact UI sort/language verification, valid complete DOM cards, and the requested number of matching reviews (default 100, minimum 1). It does not call internal RPC or bypass blocks. No account credentials needed. Current Chrome Web Store robots policy disallows review paths; do not enable scheduled collection.
-
-The supplied original script had a malformed URL and wrote only truncated RPC snippets, not reviews. This version uses DOM extraction and exact text/date/rating validation, bounded pagination, atomic incremental JSON saving, and preserves the old file on failure. Browser fixture is synthetic; live selectors and complete coverage remain unverified. Do not publish review data. The repository is currently public according to API; workflow does not upload or commit review text. No automatic daily run until source access and actual collection are validated.
-
-Default ranking is lowest_rating; use --sort newest for recent reviews. --limit 1..100. The code preserves source order and fails on incorrect ordering or insufficient samples rather than relabeling them as top 100.
-
-Change EXTENSION_ID in main.py or use --target / Actions input. Default: Eye Dropper. MetaMask ID: nkbihfbeogaeaoehlefnkodbefgpgknn.
+# Chrome 插件市场雷达
+独立项目重构，仅官方公开商品页和公开专题/分类发现。旧评论采集、第三方数据接口及相关工作流不再保留于当前主分支。Git 历史未重写，其他项目不动。
+- 每日 UTC 01:17（北京时间 09:17）定时采集，最多40款/次，保存 data/YYYY-MM-DD.json；同日合并。
+- python -m unittest -v; pip install playwright==1.51.0; python -m playwright install chromium; python main.py; python report.py
+- docs/index.html 为静态中文看板，下载 Actions artifact 后打开。未启用公开站点。
+- 7/30/90 天窗口要求确切同日基线，仅比较同时存在的插件。用户数为官方展示的取整量；评分人数为辅助信号。固定样本总量趋势避免覆盖变化造成假增长。
+- 上架时间仅在官方明确字段存在时保留；首次发现和更新时间不是上架时间。首次建库不计为新上架。真实上架趋势、集中上架分类与首次发现趋势分别统计。
+- 当前是有限样本，不能当作 Chrome 全市场；尚未验证 sitemap 扩展、完整分类字段和真实日期覆盖；不制造历史。仓库目前 public，仅存公开商品元数据，不存评论或用户身份。
