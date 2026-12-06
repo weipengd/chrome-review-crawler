@@ -143,6 +143,27 @@ def merge_save(path, target, rows, coverage):
     temp.replace(path)
     return len(unique)
 
+def select_ordered_low_reviews(rows, limit=100, sort_by="lowest_rating"):
+    """Preserve source order. Never claim a sorted result by silently reordering it."""
+    if type(limit) is not int or not 1 <= limit <= 100:
+        raise ValueError("invalid limit")
+    if sort_by not in ("lowest_rating", "newest"):
+        raise ValueError("invalid ranking")
+    unique = {}
+    for row in rows:
+        rid = row["review_id"]
+        if rid in unique and unique[rid] != row:
+            raise ValueError("conflicting duplicate review")
+        unique[rid] = row
+    ordered = list(unique.values())
+    field = "date_iso" if sort_by == "newest" else "rating"
+    if any((a[field] < b[field] if sort_by == "newest" else a[field] > b[field])
+           for a, b in zip(ordered, ordered[1:])):
+        raise ValueError("source ordering not verified")
+    low = [r for r in ordered if r["rating"] in (1, 2)]
+    return low[:limit]
+
+
 async def browser_check(target, policy, review_mode=False, limit=100, sort_by='lowest_rating'):
     if type(limit) is not int or not 1 <= limit <= 100 or sort_by not in ('lowest_rating', 'newest'):
         raise ValueError('invalid collection options')
@@ -204,15 +225,13 @@ async def browser_check(target, policy, review_mode=False, limit=100, sort_by='l
                 if not batch:
                     raise ValueError("no verifiable review cards")
                 for row in batch:
-                    seen[row["review_id"]] = row
-                ordered = list(seen.values())
-                if sort_by == "newest" and any(a["date_iso"] < b["date_iso"] for a,b in zip(ordered, ordered[1:])):
-                    raise ValueError("newest ordering not verified")
-                if sort_by == "lowest_rating" and any(a["rating"] > b["rating"] for a,b in zip(ordered, ordered[1:])):
-                    raise ValueError("lowest rating ordering not verified")
-                low = [r for r in ordered if r["rating"] in (1,2)]
-                if len(low) >= limit:
-                    return low[:limit]
+                    rid = row["review_id"]
+                    if rid in seen and seen[rid] != row:
+                        raise ValueError("review changed during pagination")
+                    seen[rid] = row
+                low = select_ordered_low_reviews(seen.values(), limit, sort_by)
+                if len(low) == limit:
+                    return low
                 load = page.get_by_role("button", name=re.compile(r"^(Load more|More reviews)$", re.I))
                 if await load.count() != 1 or not await load.is_visible():
                     break
