@@ -1,0 +1,72 @@
+name: Sider holographic MVP - official detail
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/sider-mvp.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          pip install playwright==1.51.0
+          python -m playwright install --with-deps chromium
+      - name: Collect permitted official listing metadata
+        run: |
+          python - <<'PY'
+          import json,re,asyncio
+          from main import read_policy,policy_allows,AGENT,Blocked
+          from playwright.async_api import async_playwright
+          from urllib.parse import urlsplit
+          target='difoiogjjojoaoomphldepapgpbgkhkb'
+          url='https://chromewebstore.google.com/detail/sider-ai-sidebar-with-cha/'+target
+          policy=read_policy()
+          review_allowed=policy_allows(policy,url+'/reviews')
+          if not policy_allows(policy,url):
+              raise Blocked('detail policy disallows access')
+          async def collect():
+              async with async_playwright() as p:
+                  browser=await p.chromium.launch(headless=True)
+                  try:
+                      page=await browser.new_page(locale='en-US',user_agent=AGENT)
+                      async def guard(route):
+                          req=route.request
+                          u=urlsplit(req.url)
+                          if req.is_navigation_request() and not policy_allows(policy,req.url):
+                              return await route.abort()
+                          if u.hostname=='chromewebstore.google.com' and 'batchexecute' in u.path:
+                              return await route.abort()
+                          await route.continue_()
+                      await page.route('**/*',guard)
+                      resp=await page.goto(url,wait_until='domcontentloaded',timeout=25000)
+                      if not resp or resp.status!=200 or target not in urlsplit(page.url).path or not policy_allows(policy,page.url):
+                          raise Blocked('detail unavailable')
+                      title=await page.locator('h1').first.inner_text(timeout=12000)
+                      body=await page.locator('body').inner_text(timeout=12000)
+                      def extract(pattern):
+                          m=re.search(pattern,body,re.I|re.M)
+                          return m.group(1).strip() if m else None
+                      record={'title':title,'source_url':page.url,'http_status':resp.status,
+                        'rating':extract(r'(?m)^\s*([0-5]\.\d)\s*(?:out of 5)?\s*$'),
+                        'rating_count':extract(r'([\d.,]+\s*[KM]?)\s+ratings\b'),
+                        'users':extract(r'([\d.,]+\s*[KM]?)\s+users\b'),
+                        'version':extract(r'^Version\s*\n\s*([^\n]+)'),
+                        'updated':extract(r'^Updated\s*\n\s*([^\n]+)'),
+                        'size':extract(r'^Size\s*\n\s*([^\n]+)'),
+                        'languages':extract(r'^Languages\s*\n\s*([^\n]+)'),
+                        'developer':extract(r'^Developer\s*\n\s*([^\n]+)'),
+                        'privacy_discloses_pii':'Personally identifiable information' in body,
+                        'privacy_discloses_website_content':'Website content' in body,
+                        'review_path_allowed':review_allowed,'review_requests':0,'reviews_collected':0}
+                      print('SIDER_MVP '+json.dumps(record,ensure_ascii=False))
+                  finally:
+                      await browser.close()
+          asyncio.run(collect())
+          PY
