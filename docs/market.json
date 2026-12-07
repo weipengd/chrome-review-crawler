@@ -1,22 +1,23 @@
 {
   "days": [
-    "2026-12-06"
+    "2026-12-06",
+    "2026-12-07"
   ],
   "growth": {
     "7": {
-      "baseline": "2026-11-29",
+      "baseline": "2026-11-30",
       "matched": 0,
       "by_delta": [],
       "by_pct": []
     },
     "30": {
-      "baseline": "2026-11-06",
+      "baseline": "2026-11-07",
       "matched": 0,
       "by_delta": [],
       "by_pct": []
     },
     "90": {
-      "baseline": "2026-09-07",
+      "baseline": "2026-09-08",
       "matched": 0,
       "by_delta": [],
       "by_pct": []
@@ -25,14 +26,12 @@
   "windows": {
     "7": {
       "launch": {},
-      "discovery": {},
+      "discovery": {
+        "未知": 1
+      },
       "growth": {},
       "matched": {},
       "launch_days": [
-        [
-          "2026-11-30",
-          0
-        ],
         [
           "2026-12-01",
           0
@@ -56,20 +55,27 @@
         [
           "2026-12-06",
           0
+        ],
+        [
+          "2026-12-07",
+          0
         ]
       ],
-      "discovery_days": []
+      "discovery_days": [
+        [
+          "2026-12-07",
+          1
+        ]
+      ]
     },
     "30": {
       "launch": {},
-      "discovery": {},
+      "discovery": {
+        "未知": 1
+      },
       "growth": {},
       "matched": {},
       "launch_days": [
-        [
-          "2026-11-07",
-          0
-        ],
         [
           "2026-11-08",
           0
@@ -185,20 +191,27 @@
         [
           "2026-12-06",
           0
+        ],
+        [
+          "2026-12-07",
+          0
         ]
       ],
-      "discovery_days": []
+      "discovery_days": [
+        [
+          "2026-12-07",
+          1
+        ]
+      ]
     },
     "90": {
       "launch": {},
-      "discovery": {},
+      "discovery": {
+        "未知": 1
+      },
       "growth": {},
       "matched": {},
       "launch_days": [
-        [
-          "2026-09-08",
-          0
-        ],
         [
           "2026-09-09",
           0
@@ -554,19 +567,32 @@
         [
           "2026-12-06",
           0
+        ],
+        [
+          "2026-12-07",
+          0
         ]
       ],
-      "discovery_days": []
+      "discovery_days": [
+        [
+          "2026-12-07",
+          1
+        ]
+      ]
     }
   },
   "new": [],
   "series": [
     [
       "2026-12-06",
-      202306000
+      202286000
+    ],
+    [
+      "2026-12-07",
+      202287000
     ]
   ],
-  "cohort": 40,
+  "cohort": 39,
   "latest": [
     {
       "id": "difoiogjjojoaoomphldepapgpbgkhkb",
@@ -628,8 +654,8 @@
       "category": null,
       "published_date": null,
       "published_source": null,
-      "updated": "November 30, 2026",
-      "version": "4.128.0",
+      "updated": "December 6, 2026",
+      "version": "4.129.0",
       "first_seen": "2026-12-06"
     },
     {
@@ -676,8 +702,8 @@
       "category": null,
       "published_date": null,
       "published_source": null,
-      "updated": "December 5, 2026",
-      "version": "19.5.1",
+      "updated": "December 6, 2026",
+      "version": "19.6.0",
       "first_seen": "2026-12-06"
     },
     {
@@ -836,8 +862,8 @@
       "category": null,
       "published_date": null,
       "published_source": null,
-      "updated": "November 22, 2026",
-      "version": "1.1.1",
+      "updated": "December 7, 2026",
+      "version": "1.1.2",
       "first_seen": "2026-12-06"
     },
     {
@@ -876,8 +902,8 @@
       "id": "oeamjgnkoelgkegbphiminanlbegaaga",
       "name": "Pebble - Digital Carbon Emissions Calculator",
       "url": "https://chromewebstore.google.com/detail/pebble-digital-carbon-emi/oeamjgnkoelgkegbphiminanlbegaaga",
-      "users_display": "1,000",
-      "users": 1000,
+      "users_display": "2,000",
+      "users": 2000,
       "rating": 4.7,
       "ratings_display": "20",
       "ratings_count": 20,
@@ -959,13 +985,13 @@
       "users_display": "200,000",
       "users": 200000,
       "rating": 4.2,
-      "ratings_display": "218",
-      "ratings_count": 218,
+      "ratings_display": "219",
+      "ratings_count": 219,
       "category": null,
       "published_date": null,
       "published_source": null,
-      "updated": "December 4, 2026",
-      "version": "3.0.4",
+      "updated": "December 7, 2026",
+      "version": "3.0.5",
       "first_seen": "2026-12-06"
     },
     {
@@ -975,8 +1001,8 @@
       "users_display": "2,000,000",
       "users": 2000000,
       "rating": 4.9,
-      "ratings_display": "726",
-      "ratings_count": 726,
+      "ratings_display": "728",
+      "ratings_count": 728,
       "category": null,
       "published_date": null,
       "published_source": null,
@@ -1022,7 +1048,7 @@
       "url": "https://chromewebstore.google.com/detail/bettercampus-prev-betterc/cndibmoanboadcifjkjbdpjgfedanolh",
       "users_display": "2,000,000",
       "users": 2000000,
-      "rating": 4.3,
+      "rating": 4.4,
       "ratings_display": "4.7K",
       "ratings_count": 4700,
       "category": null,
@@ -1049,20 +1075,20 @@
       "first_seen": "2026-12-06"
     },
     {
-      "id": "ioebblnijghcghflgjlgbhjbdgkofcjp",
-      "name": "Blend & Run: Enable copy and paste",
-      "url": "https://chromewebstore.google.com/detail/blend-run-enable-copy-and/ioebblnijghcghflgjlgbhjbdgkofcjp",
-      "users_display": "20,000",
-      "users": 20000,
-      "rating": 4.7,
-      "ratings_display": "887",
-      "ratings_count": 887,
+      "id": "ohffojhdniagefegnmjfpfidnjofekpj",
+      "name": "RoQoL - Improve your Roblox experience",
+      "url": "https://chromewebstore.google.com/detail/roqol-improve-your-roblox/ohffojhdniagefegnmjfpfidnjofekpj",
+      "users_display": "100,000",
+      "users": 100000,
+      "rating": 4.6,
+      "ratings_display": "333",
+      "ratings_count": 333,
       "category": null,
       "published_date": null,
       "published_source": null,
-      "updated": "February 19, 2024",
-      "version": "1.0.0.3",
-      "first_seen": "2026-12-06"
+      "updated": "December 2, 2026",
+      "version": "2.75.1",
+      "first_seen": "2026-12-07"
     },
     {
       "id": "jghecgabfgfdldnmbfkhmffcabddioke",
@@ -1119,8 +1145,8 @@
       "users_display": "500,000",
       "users": 500000,
       "rating": 4.7,
-      "ratings_display": "222",
-      "ratings_count": 222,
+      "ratings_display": "224",
+      "ratings_count": 224,
       "category": null,
       "published_date": null,
       "published_source": null,
@@ -1210,5 +1236,5 @@
     }
   ],
   "verified_launch_count": 0,
-  "catalog_count": 40
+  "catalog_count": 41
 }
