@@ -2,23 +2,24 @@
   "days": [
     "2026-12-06",
     "2026-12-07",
-    "2026-12-08"
+    "2026-12-08",
+    "2026-12-09"
   ],
   "growth": {
     "7": {
-      "baseline": "2026-12-01",
+      "baseline": "2026-12-02",
       "matched": 0,
       "by_delta": [],
       "by_pct": []
     },
     "30": {
-      "baseline": "2026-11-08",
+      "baseline": "2026-11-09",
       "matched": 0,
       "by_delta": [],
       "by_pct": []
     },
     "90": {
-      "baseline": "2026-09-09",
+      "baseline": "2026-09-10",
       "matched": 0,
       "by_delta": [],
       "by_pct": []
@@ -28,15 +29,11 @@
     "7": {
       "launch": {},
       "discovery": {
-        "未知": 10
+        "未知": 13
       },
       "growth": {},
       "matched": {},
       "launch_days": [
-        [
-          "2026-12-02",
-          0
-        ],
         [
           "2026-12-03",
           0
@@ -60,6 +57,10 @@
         [
           "2026-12-08",
           0
+        ],
+        [
+          "2026-12-09",
+          0
         ]
       ],
       "discovery_days": [
@@ -70,21 +71,21 @@
         [
           "2026-12-08",
           9
+        ],
+        [
+          "2026-12-09",
+          3
         ]
       ]
     },
     "30": {
       "launch": {},
       "discovery": {
-        "未知": 10
+        "未知": 13
       },
       "growth": {},
       "matched": {},
       "launch_days": [
-        [
-          "2026-11-09",
-          0
-        ],
         [
           "2026-11-10",
           0
@@ -200,6 +201,10 @@
         [
           "2026-12-08",
           0
+        ],
+        [
+          "2026-12-09",
+          0
         ]
       ],
       "discovery_days": [
@@ -210,21 +215,21 @@
         [
           "2026-12-08",
           9
+        ],
+        [
+          "2026-12-09",
+          3
         ]
       ]
     },
     "90": {
       "launch": {},
       "discovery": {
-        "未知": 10
+        "未知": 13
       },
       "growth": {},
       "matched": {},
       "launch_days": [
-        [
-          "2026-09-10",
-          0
-        ],
         [
           "2026-09-11",
           0
@@ -580,6 +585,10 @@
         [
           "2026-12-08",
           0
+        ],
+        [
+          "2026-12-09",
+          0
         ]
       ],
       "discovery_days": [
@@ -590,6 +599,10 @@
         [
           "2026-12-08",
           9
+        ],
+        [
+          "2026-12-09",
+          3
         ]
       ]
     }
@@ -598,18 +611,22 @@
   "series": [
     [
       "2026-12-06",
-      121638000
+      121338000
     ],
     [
       "2026-12-07",
-      121639000
+      121339000
     ],
     [
       "2026-12-08",
-      121639000
+      121339000
+    ],
+    [
+      "2026-12-09",
+      121339000
     ]
   ],
-  "cohort": 31,
+  "cohort": 30,
   "latest": [
     {
       "id": "difoiogjjojoaoomphldepapgpbgkhkb",
@@ -623,7 +640,7 @@
       "category": null,
       "published_date": null,
       "published_source": null,
-      "updated": "December 2, 2026",
+      "updated": "December 9, 2026",
       "version": "5.35.11",
       "first_seen": "2026-12-06"
     },
@@ -633,7 +650,7 @@
       "url": "https://chromewebstore.google.com/detail/grammarly-ai-writing-assi/kbfnbcaeplbcioakkpcpgfkobkghlhen",
       "users_display": "40M",
       "users": 40000000,
-      "rating": 3.9,
+      "rating": 3.8,
       "ratings_display": "43.2K",
       "ratings_count": 43200,
       "category": null,
@@ -710,7 +727,7 @@
     {
       "id": "eanggfilgoajaocelnaflolkadkeghjp",
       "name": "HARPA AI: Web Automation with ChatGPT, Claude, Gemini, Grok",
-      "url": "https://chromewebstore.google.com/detail/harpa-ai-web-automation-w/eanggfilgoajaocelnaflolkadkeghjp",
+      "url": "https://chromewebstore.google.com/detail/harpa-ai-agent-web-automa/eanggfilgoajaocelnaflolkadkeghjp",
       "users_display": "400K",
       "users": 400000,
       "rating": 4.5,
@@ -719,8 +736,8 @@
       "category": null,
       "published_date": null,
       "published_source": null,
-      "updated": "December 8, 2026",
-      "version": "19.6.0",
+      "updated": "December 9, 2026",
+      "version": "19.7.0",
       "first_seen": "2026-12-06"
     },
     {
@@ -986,8 +1003,8 @@
       "users_display": "500K",
       "users": 500000,
       "rating": 4.4,
-      "ratings_display": "331",
-      "ratings_count": 331,
+      "ratings_display": "332",
+      "ratings_count": 332,
       "category": null,
       "published_date": null,
       "published_source": null,
@@ -1007,8 +1024,8 @@
       "category": null,
       "published_date": null,
       "published_source": null,
-      "updated": "December 8, 2026",
-      "version": "3.0.6",
+      "updated": "December 9, 2026",
+      "version": "3.0.7",
       "first_seen": "2026-12-06"
     },
     {
@@ -1018,8 +1035,8 @@
       "users_display": "2M",
       "users": 2000000,
       "rating": 4.9,
-      "ratings_display": "729",
-      "ratings_count": 729,
+      "ratings_display": "730",
+      "ratings_count": 730,
       "category": null,
       "published_date": null,
       "published_source": null,
@@ -1079,8 +1096,8 @@
       "id": "mjjgmlmpeaikcaajghilhnioimmaibon",
       "name": "Boxel 3D",
       "url": "https://chromewebstore.google.com/detail/boxel-3d/mjjgmlmpeaikcaajghilhnioimmaibon",
-      "users_display": "500K",
-      "users": 500000,
+      "users_display": "400K",
+      "users": 400000,
       "rating": 4.3,
       "ratings_display": "1.9K",
       "ratings_count": 1900,
@@ -1167,25 +1184,41 @@
       "category": null,
       "published_date": null,
       "published_source": null,
-      "updated": "December 3, 2026",
-      "version": "1.28.0",
+      "updated": "December 9, 2026",
+      "version": "1.28.1",
       "first_seen": "2026-12-08"
     },
     {
-      "id": "nmmicjeknamkfloonkhhcjmomieiodli",
-      "name": "YouTube Summary with ChatGPT & Claude",
-      "url": "https://chromewebstore.google.com/detail/youtube-summary-with-chat/nmmicjeknamkfloonkhhcjmomieiodli",
-      "users_display": "2M",
-      "users": 2000000,
-      "rating": 4.2,
-      "ratings_display": "4.2K",
-      "ratings_count": 4200,
+      "id": "mdanidgdpmkimeiiojknlnekblgmpdll",
+      "name": "Boomerang for Gmail",
+      "url": "https://chromewebstore.google.com/detail/boomerang-for-gmail/mdanidgdpmkimeiiojknlnekblgmpdll",
+      "users_display": "900K",
+      "users": 900000,
+      "rating": 4.9,
+      "ratings_display": "2.1K",
+      "ratings_count": 2100,
       "category": null,
       "published_date": null,
       "published_source": null,
-      "updated": "November 19, 2026",
-      "version": "2.4.2",
-      "first_seen": "2026-12-08"
+      "updated": "November 9, 2026",
+      "version": "1.9.10",
+      "first_seen": "2026-12-09"
+    },
+    {
+      "id": "ailcmbgekjpnablpdkmaaccecekgdhlh",
+      "name": "Tab Manager by Workona",
+      "url": "https://chromewebstore.google.com/detail/tab-manager-by-workona/ailcmbgekjpnablpdkmaaccecekgdhlh",
+      "users_display": "200K",
+      "users": 200000,
+      "rating": 4.3,
+      "ratings_display": "3.8K",
+      "ratings_count": 3800,
+      "category": null,
+      "published_date": null,
+      "published_source": null,
+      "updated": "October 9, 2026",
+      "version": "3.1.35",
+      "first_seen": "2026-12-09"
     },
     {
       "id": "cndibmoanboadcifjkjbdpjgfedanolh",
@@ -1204,54 +1237,38 @@
       "first_seen": "2026-12-06"
     },
     {
-      "id": "mcbpblocgmgfnpjjppndjkmgjaogfceg",
-      "name": "Full Page Screenshot & PDF - Screen Capture by FireShot",
-      "url": "https://chromewebstore.google.com/detail/full-page-screenshot-pdf/mcbpblocgmgfnpjjppndjkmgjaogfceg",
-      "users_display": "3M",
-      "users": 3000000,
-      "rating": 4.9,
-      "ratings_display": "53.3K",
-      "ratings_count": 53300,
+      "id": "nmmicjeknamkfloonkhhcjmomieiodli",
+      "name": "YouTube Summary with ChatGPT & Claude",
+      "url": "https://chromewebstore.google.com/detail/youtube-summary-with-chat/nmmicjeknamkfloonkhhcjmomieiodli",
+      "users_display": "2M",
+      "users": 2000000,
+      "rating": 4.2,
+      "ratings_display": "4.2K",
+      "ratings_count": 4200,
       "category": null,
       "published_date": null,
       "published_source": null,
-      "updated": "November 25, 2026",
-      "version": "2.1.4.26",
+      "updated": "November 19, 2026",
+      "version": "2.4.2",
       "first_seen": "2026-12-08"
     },
     {
-      "id": "ijkmjnaahlnmdjjlbhbjbhlnmadmmlgg",
-      "name": "2048",
-      "url": "https://chromewebstore.google.com/detail/2048/ijkmjnaahlnmdjjlbhbjbhlnmadmmlgg",
-      "users_display": "300K",
-      "users": 300000,
-      "rating": 4.8,
-      "ratings_display": "2K",
-      "ratings_count": 2000,
-      "category": null,
-      "published_date": null,
-      "published_source": null,
-      "updated": "October 22, 2026",
-      "version": "1.1.0.54",
-      "first_seen": "2026-12-06"
-    },
-    {
-      "id": "ilbhikianmkphlgecmpjhjkdneknehap",
-      "name": "Christmas Home Page",
-      "url": "https://chromewebstore.google.com/detail/christmas-home-page/ilbhikianmkphlgecmpjhjkdneknehap",
+      "id": "ifjleokejkklabhcfhppncfdbkmakhdp",
+      "name": "RoAvatar - Roblox Avatar Editor Improved",
+      "url": "https://chromewebstore.google.com/detail/roavatar-roblox-avatar-ed/ifjleokejkklabhcfhppncfdbkmakhdp",
       "users_display": "10K",
       "users": 10000,
-      "rating": 4.7,
-      "ratings_display": "19",
-      "ratings_count": 19,
+      "rating": 4.4,
+      "ratings_display": "31",
+      "ratings_count": 31,
       "category": null,
       "published_date": null,
       "published_source": null,
-      "updated": "August 21, 2026",
-      "version": "2.0.2",
-      "first_seen": "2026-12-08"
+      "updated": "December 8, 2026",
+      "version": "1.7.9",
+      "first_seen": "2026-12-09"
     }
   ],
   "verified_launch_count": 0,
-  "catalog_count": 50
+  "catalog_count": 53
 }
