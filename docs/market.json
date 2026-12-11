@@ -4,23 +4,24 @@
     "2026-12-07",
     "2026-12-08",
     "2026-12-09",
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-11"
   ],
   "growth": {
     "7": {
-      "baseline": "2026-12-03",
+      "baseline": "2026-12-04",
       "matched": 0,
       "by_delta": [],
       "by_pct": []
     },
     "30": {
-      "baseline": "2026-11-10",
+      "baseline": "2026-11-11",
       "matched": 0,
       "by_delta": [],
       "by_pct": []
     },
     "90": {
-      "baseline": "2026-09-11",
+      "baseline": "2026-09-12",
       "matched": 0,
       "by_delta": [],
       "by_pct": []
@@ -35,10 +36,6 @@
       "growth": {},
       "matched": {},
       "launch_days": [
-        [
-          "2026-12-04",
-          0
-        ],
         [
           "2026-12-05",
           0
@@ -62,6 +59,10 @@
         [
           "2026-12-10",
           0
+        ],
+        [
+          "2026-12-11",
+          0
         ]
       ],
       "discovery_days": [
@@ -80,6 +81,10 @@
         [
           "2026-12-10",
           3
+        ],
+        [
+          "2026-12-11",
+          0
         ]
       ]
     },
@@ -91,10 +96,6 @@
       "growth": {},
       "matched": {},
       "launch_days": [
-        [
-          "2026-11-11",
-          0
-        ],
         [
           "2026-11-12",
           0
@@ -210,6 +211,10 @@
         [
           "2026-12-10",
           0
+        ],
+        [
+          "2026-12-11",
+          0
         ]
       ],
       "discovery_days": [
@@ -228,6 +233,10 @@
         [
           "2026-12-10",
           3
+        ],
+        [
+          "2026-12-11",
+          0
         ]
       ]
     },
@@ -239,10 +248,6 @@
       "growth": {},
       "matched": {},
       "launch_days": [
-        [
-          "2026-09-12",
-          0
-        ],
         [
           "2026-09-13",
           0
@@ -598,6 +603,10 @@
         [
           "2026-12-10",
           0
+        ],
+        [
+          "2026-12-11",
+          0
         ]
       ],
       "discovery_days": [
@@ -616,6 +625,10 @@
         [
           "2026-12-10",
           3
+        ],
+        [
+          "2026-12-11",
+          0
         ]
       ]
     }
@@ -641,6 +654,10 @@
     [
       "2026-12-10",
       121238000
+    ],
+    [
+      "2026-12-11",
+      121138000
     ]
   ],
   "cohort": 30,
@@ -753,8 +770,8 @@
       "category": null,
       "published_date": null,
       "published_source": null,
-      "updated": "December 10, 2026",
-      "version": "19.8.0",
+      "updated": "December 11, 2026",
+      "version": "19.8.1",
       "first_seen": "2026-12-06"
     },
     {
@@ -817,8 +834,8 @@
       "category": null,
       "published_date": null,
       "published_source": null,
-      "updated": "December 9, 2026",
-      "version": "2026.12.9",
+      "updated": "December 11, 2026",
+      "version": "2026.12.11",
       "first_seen": "2026-12-06"
     },
     {
@@ -876,8 +893,8 @@
       "users_display": "800K",
       "users": 800000,
       "rating": 4.0,
-      "ratings_display": "311",
-      "ratings_count": 311,
+      "ratings_display": "312",
+      "ratings_count": 312,
       "category": null,
       "published_date": null,
       "published_source": null,
@@ -1020,8 +1037,8 @@
       "users_display": "500K",
       "users": 500000,
       "rating": 4.4,
-      "ratings_display": "332",
-      "ratings_count": 332,
+      "ratings_display": "333",
+      "ratings_count": 333,
       "category": null,
       "published_date": null,
       "published_source": null,
@@ -1033,16 +1050,16 @@
       "id": "cflakkfdifccmpjmakkjpignhgiebpkd",
       "name": "Offline Games - No Wifi Games",
       "url": "https://chromewebstore.google.com/detail/offline-games-no-wifi-gam/cflakkfdifccmpjmakkjpignhgiebpkd",
-      "users_display": "200K",
-      "users": 200000,
+      "users_display": "100K",
+      "users": 100000,
       "rating": 4.2,
       "ratings_display": "219",
       "ratings_count": 219,
       "category": null,
       "published_date": null,
       "published_source": null,
-      "updated": "December 10, 2026",
-      "version": "3.0.8",
+      "updated": "December 11, 2026",
+      "version": "3.0.9",
       "first_seen": "2026-12-06"
     },
     {
@@ -1068,46 +1085,14 @@
       "users_display": "2M",
       "users": 2000000,
       "rating": 4.9,
-      "ratings_display": "731",
-      "ratings_count": 731,
+      "ratings_display": "733",
+      "ratings_count": 733,
       "category": null,
       "published_date": null,
       "published_source": null,
       "updated": "November 15, 2025",
       "version": "2.38.17",
       "first_seen": "2026-12-06"
-    },
-    {
-      "id": "jhegmncopobmnnmcdaobcepcamekoomb",
-      "name": "Helix Fruit Jump Arcade Game",
-      "url": "https://chromewebstore.google.com/detail/helix-fruit-jump-arcade-g/jhegmncopobmnnmcdaobcepcamekoomb",
-      "users_display": "200K",
-      "users": 200000,
-      "rating": 4.2,
-      "ratings_display": "62",
-      "ratings_count": 62,
-      "category": null,
-      "published_date": null,
-      "published_source": null,
-      "updated": "November 22, 2026",
-      "version": "4.0",
-      "first_seen": "2026-12-06"
-    },
-    {
-      "id": "oppflpnigmhkldmdmmbnopidlhahanji",
-      "name": "Snake",
-      "url": "https://chromewebstore.google.com/detail/snake/oppflpnigmhkldmdmmbnopidlhahanji",
-      "users_display": "400K",
-      "users": 400000,
-      "rating": 4.5,
-      "ratings_display": "136",
-      "ratings_count": 136,
-      "category": null,
-      "published_date": null,
-      "published_source": null,
-      "updated": "August 8, 2026",
-      "version": "2.2.40",
-      "first_seen": "2026-12-10"
     },
     {
       "id": "eimadpbcbfnmbkopoojfekhnkhdbieeh",
@@ -1124,6 +1109,38 @@
       "updated": "November 6, 2026",
       "version": "4.9.135",
       "first_seen": "2026-12-08"
+    },
+    {
+      "id": "oppflpnigmhkldmdmmbnopidlhahanji",
+      "name": "Snake",
+      "url": "https://chromewebstore.google.com/detail/snake/oppflpnigmhkldmdmmbnopidlhahanji",
+      "users_display": "400K",
+      "users": 400000,
+      "rating": 4.5,
+      "ratings_display": "134",
+      "ratings_count": 134,
+      "category": null,
+      "published_date": null,
+      "published_source": null,
+      "updated": "August 8, 2026",
+      "version": "2.2.40",
+      "first_seen": "2026-12-10"
+    },
+    {
+      "id": "jhegmncopobmnnmcdaobcepcamekoomb",
+      "name": "Helix Fruit Jump Arcade Game",
+      "url": "https://chromewebstore.google.com/detail/helix-fruit-jump-arcade-g/jhegmncopobmnnmcdaobcepcamekoomb",
+      "users_display": "200K",
+      "users": 200000,
+      "rating": 4.2,
+      "ratings_display": "62",
+      "ratings_count": 62,
+      "category": null,
+      "published_date": null,
+      "published_source": null,
+      "updated": "November 22, 2026",
+      "version": "4.0",
+      "first_seen": "2026-12-06"
     },
     {
       "id": "jghecgabfgfdldnmbfkhmffcabddioke",
@@ -1174,6 +1191,22 @@
       "first_seen": "2026-12-08"
     },
     {
+      "id": "ifjleokejkklabhcfhppncfdbkmakhdp",
+      "name": "RoAvatar - Roblox Avatar Editor Improved",
+      "url": "https://chromewebstore.google.com/detail/roavatar-roblox-avatar-ed/ifjleokejkklabhcfhppncfdbkmakhdp",
+      "users_display": "10K",
+      "users": 10000,
+      "rating": 4.5,
+      "ratings_display": "35",
+      "ratings_count": 35,
+      "category": null,
+      "published_date": null,
+      "published_source": null,
+      "updated": "December 8, 2026",
+      "version": "1.7.9",
+      "first_seen": "2026-12-09"
+    },
+    {
       "id": "becfinhbfclcgokjlobojlnldbfillpf",
       "name": "Chat with all AI models (Gemini, Claude, DeepSeek…) & AI Agents | AITOPIA",
       "url": "https://chromewebstore.google.com/detail/chat-with-all-ai-models-g/becfinhbfclcgokjlobojlnldbfillpf",
@@ -1201,8 +1234,8 @@
       "category": null,
       "published_date": null,
       "published_source": null,
-      "updated": "November 25, 2026",
-      "version": "8.12",
+      "updated": "December 11, 2026",
+      "version": "8.13",
       "first_seen": "2026-12-08"
     },
     {
@@ -1212,8 +1245,8 @@
       "users_display": "6M",
       "users": 6000000,
       "rating": 4.5,
-      "ratings_display": "65.8K",
-      "ratings_count": 65800,
+      "ratings_display": "65.9K",
+      "ratings_count": 65900,
       "category": null,
       "published_date": null,
       "published_source": null,
@@ -1249,8 +1282,8 @@
       "category": null,
       "published_date": null,
       "published_source": null,
-      "updated": "December 7, 2026",
-      "version": "10.1.0",
+      "updated": "December 10, 2026",
+      "version": "10.1.1",
       "first_seen": "2026-12-06"
     },
     {
@@ -1260,30 +1293,14 @@
       "users_display": "9K",
       "users": 9000,
       "rating": 4.9,
-      "ratings_display": "40",
-      "ratings_count": 40,
+      "ratings_display": "41",
+      "ratings_count": 41,
       "category": null,
       "published_date": null,
       "published_source": null,
       "updated": "December 10, 2026",
-      "version": "1.28.4",
+      "version": "1.28.5",
       "first_seen": "2026-12-08"
-    },
-    {
-      "id": "ailcmbgekjpnablpdkmaaccecekgdhlh",
-      "name": "Tab Manager by Workona",
-      "url": "https://chromewebstore.google.com/detail/tab-manager-by-workona/ailcmbgekjpnablpdkmaaccecekgdhlh",
-      "users_display": "200K",
-      "users": 200000,
-      "rating": 4.3,
-      "ratings_display": "3.8K",
-      "ratings_count": 3800,
-      "category": null,
-      "published_date": null,
-      "published_source": null,
-      "updated": "October 9, 2026",
-      "version": "3.1.35",
-      "first_seen": "2026-12-09"
     }
   ],
   "verified_launch_count": 0,
