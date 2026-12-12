@@ -5,23 +5,24 @@
     "2026-12-08",
     "2026-12-09",
     "2026-12-10",
-    "2026-12-11"
+    "2026-12-11",
+    "2026-12-12"
   ],
   "growth": {
     "7": {
-      "baseline": "2026-12-04",
+      "baseline": "2026-12-05",
       "matched": 0,
       "by_delta": [],
       "by_pct": []
     },
     "30": {
-      "baseline": "2026-11-11",
+      "baseline": "2026-11-12",
       "matched": 0,
       "by_delta": [],
       "by_pct": []
     },
     "90": {
-      "baseline": "2026-09-12",
+      "baseline": "2026-09-13",
       "matched": 0,
       "by_delta": [],
       "by_pct": []
@@ -36,10 +37,6 @@
       "growth": {},
       "matched": {},
       "launch_days": [
-        [
-          "2026-12-05",
-          0
-        ],
         [
           "2026-12-06",
           0
@@ -63,6 +60,10 @@
         [
           "2026-12-11",
           0
+        ],
+        [
+          "2026-12-12",
+          0
         ]
       ],
       "discovery_days": [
@@ -85,6 +86,10 @@
         [
           "2026-12-11",
           0
+        ],
+        [
+          "2026-12-12",
+          0
         ]
       ]
     },
@@ -96,10 +101,6 @@
       "growth": {},
       "matched": {},
       "launch_days": [
-        [
-          "2026-11-12",
-          0
-        ],
         [
           "2026-11-13",
           0
@@ -215,6 +216,10 @@
         [
           "2026-12-11",
           0
+        ],
+        [
+          "2026-12-12",
+          0
         ]
       ],
       "discovery_days": [
@@ -237,6 +242,10 @@
         [
           "2026-12-11",
           0
+        ],
+        [
+          "2026-12-12",
+          0
         ]
       ]
     },
@@ -248,10 +257,6 @@
       "growth": {},
       "matched": {},
       "launch_days": [
-        [
-          "2026-09-13",
-          0
-        ],
         [
           "2026-09-14",
           0
@@ -607,6 +612,10 @@
         [
           "2026-12-11",
           0
+        ],
+        [
+          "2026-12-12",
+          0
         ]
       ],
       "discovery_days": [
@@ -628,6 +637,10 @@
         ],
         [
           "2026-12-11",
+          0
+        ],
+        [
+          "2026-12-12",
           0
         ]
       ]
@@ -657,6 +670,10 @@
     ],
     [
       "2026-12-11",
+      121138000
+    ],
+    [
+      "2026-12-12",
       121138000
     ]
   ],
@@ -770,8 +787,8 @@
       "category": null,
       "published_date": null,
       "published_source": null,
-      "updated": "December 11, 2026",
-      "version": "19.8.1",
+      "updated": "December 12, 2026",
+      "version": "19.9.0",
       "first_seen": "2026-12-06"
     },
     {
@@ -962,8 +979,8 @@
       "category": null,
       "published_date": null,
       "published_source": null,
-      "updated": "December 7, 2026",
-      "version": "1.1.59",
+      "updated": "December 11, 2026",
+      "version": "1.1.60",
       "first_seen": "2026-12-06"
     },
     {
@@ -1063,20 +1080,20 @@
       "first_seen": "2026-12-06"
     },
     {
-      "id": "iginnfkhmmfhlkagcmpgofnjhanpmklb",
-      "name": "Boxel Rebound",
-      "url": "https://chromewebstore.google.com/detail/boxel-rebound/iginnfkhmmfhlkagcmpgofnjhanpmklb",
-      "users_display": "1M",
-      "users": 1000000,
-      "rating": 4.5,
-      "ratings_display": "8.6K",
-      "ratings_count": 8600,
+      "id": "eimadpbcbfnmbkopoojfekhnkhdbieeh",
+      "name": "Dark Reader",
+      "url": "https://chromewebstore.google.com/detail/dark-reader/eimadpbcbfnmbkopoojfekhnkhdbieeh",
+      "users_display": "7M",
+      "users": 7000000,
+      "rating": 4.3,
+      "ratings_display": "13.3K",
+      "ratings_count": 13300,
       "category": null,
       "published_date": null,
       "published_source": null,
-      "updated": "October 28, 2025",
-      "version": "1.8.0.8",
-      "first_seen": "2026-12-10"
+      "updated": "November 6, 2026",
+      "version": "4.9.135",
+      "first_seen": "2026-12-08"
     },
     {
       "id": "paponcgjfojgemddooebbgniglhkajkj",
@@ -1095,20 +1112,20 @@
       "first_seen": "2026-12-06"
     },
     {
-      "id": "eimadpbcbfnmbkopoojfekhnkhdbieeh",
-      "name": "Dark Reader",
-      "url": "https://chromewebstore.google.com/detail/dark-reader/eimadpbcbfnmbkopoojfekhnkhdbieeh",
-      "users_display": "7M",
-      "users": 7000000,
-      "rating": 4.3,
-      "ratings_display": "13.3K",
-      "ratings_count": 13300,
+      "id": "iginnfkhmmfhlkagcmpgofnjhanpmklb",
+      "name": "Boxel Rebound",
+      "url": "https://chromewebstore.google.com/detail/boxel-rebound/iginnfkhmmfhlkagcmpgofnjhanpmklb",
+      "users_display": "1M",
+      "users": 1000000,
+      "rating": 4.5,
+      "ratings_display": "8.6K",
+      "ratings_count": 8600,
       "category": null,
       "published_date": null,
       "published_source": null,
-      "updated": "November 6, 2026",
-      "version": "4.9.135",
-      "first_seen": "2026-12-08"
+      "updated": "October 28, 2025",
+      "version": "1.8.0.8",
+      "first_seen": "2026-12-10"
     },
     {
       "id": "oppflpnigmhkldmdmmbnopidlhahanji",
@@ -1191,22 +1208,6 @@
       "first_seen": "2026-12-08"
     },
     {
-      "id": "ifjleokejkklabhcfhppncfdbkmakhdp",
-      "name": "RoAvatar - Roblox Avatar Editor Improved",
-      "url": "https://chromewebstore.google.com/detail/roavatar-roblox-avatar-ed/ifjleokejkklabhcfhppncfdbkmakhdp",
-      "users_display": "10K",
-      "users": 10000,
-      "rating": 4.5,
-      "ratings_display": "35",
-      "ratings_count": 35,
-      "category": null,
-      "published_date": null,
-      "published_source": null,
-      "updated": "December 8, 2026",
-      "version": "1.7.9",
-      "first_seen": "2026-12-09"
-    },
-    {
       "id": "becfinhbfclcgokjlobojlnldbfillpf",
       "name": "Chat with all AI models (Gemini, Claude, DeepSeek…) & AI Agents | AITOPIA",
       "url": "https://chromewebstore.google.com/detail/chat-with-all-ai-models-g/becfinhbfclcgokjlobojlnldbfillpf",
@@ -1239,20 +1240,20 @@
       "first_seen": "2026-12-08"
     },
     {
-      "id": "ogdlpmhglpejoiomcodnpjnfgcpmgale",
-      "name": "Custom Cursor for Chrome™",
-      "url": "https://chromewebstore.google.com/detail/custom-cursor-for-chrome/ogdlpmhglpejoiomcodnpjnfgcpmgale",
-      "users_display": "6M",
-      "users": 6000000,
+      "id": "ifjleokejkklabhcfhppncfdbkmakhdp",
+      "name": "RoAvatar - Roblox Avatar Editor Improved",
+      "url": "https://chromewebstore.google.com/detail/roavatar-roblox-avatar-ed/ifjleokejkklabhcfhppncfdbkmakhdp",
+      "users_display": "10K",
+      "users": 10000,
       "rating": 4.5,
-      "ratings_display": "65.9K",
-      "ratings_count": 65900,
+      "ratings_display": "35",
+      "ratings_count": 35,
       "category": null,
       "published_date": null,
       "published_source": null,
-      "updated": "December 9, 2026",
-      "version": "4.1.8",
-      "first_seen": "2026-12-10"
+      "updated": "December 8, 2026",
+      "version": "1.7.9",
+      "first_seen": "2026-12-09"
     },
     {
       "id": "bamdkjfjhhnjcgcjmmjdnncpglihepoi",
@@ -1271,6 +1272,22 @@
       "first_seen": "2026-12-08"
     },
     {
+      "id": "ogdlpmhglpejoiomcodnpjnfgcpmgale",
+      "name": "Custom Cursor for Chrome™",
+      "url": "https://chromewebstore.google.com/detail/custom-cursor-for-chrome/ogdlpmhglpejoiomcodnpjnfgcpmgale",
+      "users_display": "6M",
+      "users": 6000000,
+      "rating": 4.5,
+      "ratings_display": "65.9K",
+      "ratings_count": 65900,
+      "category": null,
+      "published_date": null,
+      "published_source": null,
+      "updated": "December 9, 2026",
+      "version": "4.1.8",
+      "first_seen": "2026-12-10"
+    },
+    {
       "id": "cndibmoanboadcifjkjbdpjgfedanolh",
       "name": "BetterCampus (prev. BetterCanvas)",
       "url": "https://chromewebstore.google.com/detail/bettercampus-prev-betterc/cndibmoanboadcifjkjbdpjgfedanolh",
@@ -1287,20 +1304,20 @@
       "first_seen": "2026-12-06"
     },
     {
-      "id": "leinefcadopiegfdgjddoilofknckkgh",
-      "name": "Claude Project Downloader: Export Claude Projects, Files & Chats to ZIP/PDF",
-      "url": "https://chromewebstore.google.com/detail/claude-project-downloader/leinefcadopiegfdgjddoilofknckkgh",
-      "users_display": "9K",
-      "users": 9000,
-      "rating": 4.9,
-      "ratings_display": "41",
-      "ratings_count": 41,
+      "id": "ailcmbgekjpnablpdkmaaccecekgdhlh",
+      "name": "Tab Manager by Workona",
+      "url": "https://chromewebstore.google.com/detail/tab-manager-by-workona/ailcmbgekjpnablpdkmaaccecekgdhlh",
+      "users_display": "200K",
+      "users": 200000,
+      "rating": 4.3,
+      "ratings_display": "3.8K",
+      "ratings_count": 3800,
       "category": null,
       "published_date": null,
       "published_source": null,
-      "updated": "December 10, 2026",
-      "version": "1.28.5",
-      "first_seen": "2026-12-08"
+      "updated": "October 9, 2026",
+      "version": "3.1.35",
+      "first_seen": "2026-12-09"
     }
   ],
   "verified_launch_count": 0,
