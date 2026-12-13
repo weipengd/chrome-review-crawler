@@ -6,23 +6,566 @@
     "2026-12-09",
     "2026-12-10",
     "2026-12-11",
-    "2026-12-12"
+    "2026-12-12",
+    "2026-12-13"
   ],
   "growth": {
     "7": {
-      "baseline": "2026-12-05",
-      "matched": 0,
-      "by_delta": [],
-      "by_pct": []
+      "baseline": "2026-12-06",
+      "matched": 30,
+      "by_delta": [
+        {
+          "name": "Sider: AI Sidebar with Chat & Browser Agent - ChatGPT, Claude, Gemini",
+          "id": "difoiogjjojoaoomphldepapgpbgkhkb",
+          "category": "未知",
+          "users": 5000000,
+          "delta": 0,
+          "pct": 0.0,
+          "ratings_delta": 100
+        },
+        {
+          "name": "Grammarly: AI Writing Assistant and Grammar Checker App",
+          "id": "kbfnbcaeplbcioakkpcpgfkobkghlhen",
+          "category": "未知",
+          "users": 40000000,
+          "delta": 0,
+          "pct": 0.0,
+          "ratings_delta": 0
+        },
+        {
+          "name": "Immersive Translate: AI Web, PDF & Video Translator",
+          "id": "bpoadfkcbjbfhfodiogcnhhhpibjhbnh",
+          "category": "未知",
+          "users": 3000000,
+          "delta": 0,
+          "pct": 0.0,
+          "ratings_delta": 100
+        },
+        {
+          "name": "Quillbot: AI Writing Assistant with Humanizer, Paraphraser & AI Detector",
+          "id": "iidnbdjijdkbmajdffnidomddglmieko",
+          "category": "未知",
+          "users": 6000000,
+          "delta": 0,
+          "pct": 0.0,
+          "ratings_delta": 0
+        },
+        {
+          "name": "DeepL: translate and write with AI",
+          "id": "cofdbpoegempjloogbagkncekinflcnj",
+          "category": "未知",
+          "users": 4000000,
+          "delta": 0,
+          "pct": 0.0,
+          "ratings_delta": 0
+        },
+        {
+          "name": "MaxAI: Ask AI anything as you browse (GPT, Gemini, Claude, Grok, etc.)",
+          "id": "mhnlakgilnojmhinhkckjpncpbhabphi",
+          "category": "未知",
+          "users": 700000,
+          "delta": 0,
+          "pct": 0.0,
+          "ratings_delta": 0
+        },
+        {
+          "name": "Eye Dropper",
+          "id": "hmdcmlfkchdmnmnmheododdhjedfccka",
+          "category": "未知",
+          "users": 1000000,
+          "delta": 0,
+          "pct": 0.0,
+          "ratings_delta": 0
+        },
+        {
+          "name": "JetBrains Grazie Writing Companion",
+          "id": "fonaoompfjljjllgccccgjnhnoghohgc",
+          "category": "未知",
+          "users": 10000,
+          "delta": 0,
+          "pct": 0.0,
+          "ratings_delta": 0
+        },
+        {
+          "name": "Wordtune: AI Paraphrasing and Grammar Tool",
+          "id": "nllcnknpjnininklegdoijpljgdjkijc",
+          "category": "未知",
+          "users": 1000000,
+          "delta": 0,
+          "pct": 0.0,
+          "ratings_delta": 0
+        },
+        {
+          "name": "Jetwriter AI: Reply Assistant for Email, WhatsApp, LinkedIn & More",
+          "id": "pdnenlnelpdomajfejgapbdpmjkfpjkp",
+          "category": "未知",
+          "users": 500000,
+          "delta": 0,
+          "pct": 0.0,
+          "ratings_delta": 0
+        },
+        {
+          "name": "Compose AI: AI-powered Writing Tool",
+          "id": "ddlbpiadoechcolndfeaonajmngmhblj",
+          "category": "未知",
+          "users": 300000,
+          "delta": 0,
+          "pct": 0.0,
+          "ratings_delta": 0
+        },
+        {
+          "name": "Google Translate",
+          "id": "aapbdbdomjkkjkaonfhkkikfgjllcleb",
+          "category": "未知",
+          "users": 39000000,
+          "delta": 0,
+          "pct": 0.0,
+          "ratings_delta": 0
+        },
+        {
+          "name": "Shazam: Find song names from your browser",
+          "id": "mmioliijnhnoblpgimnlajmefafdfilb",
+          "category": "未知",
+          "users": 5000000,
+          "delta": 0,
+          "pct": 0.0,
+          "ratings_delta": 0
+        },
+        {
+          "name": "Adobe Photoshop",
+          "id": "kjchkpkjpiloipaonppkmepcbhcncedo",
+          "category": "未知",
+          "users": 800000,
+          "delta": 0,
+          "pct": 0.0,
+          "ratings_delta": 1
+        },
+        {
+          "name": "Click and Clean",
+          "id": "mgngmngjioknlgjjaiiamcdbahombpfb",
+          "category": "未知",
+          "users": 100000,
+          "delta": 0,
+          "pct": 0.0,
+          "ratings_delta": 1
+        },
+        {
+          "name": "Canva Chrome Extension",
+          "id": "bjegfnhaogjfneindkaobkliokknbnfn",
+          "category": "未知",
+          "users": 100000,
+          "delta": 0,
+          "pct": 0.0,
+          "ratings_delta": 0
+        },
+        {
+          "name": "Faircado - Second hand shopping",
+          "id": "gngckpdhcngilcedefiiiapkhocojghm",
+          "category": "未知",
+          "users": 7000,
+          "delta": 0,
+          "pct": 0.0,
+          "ratings_delta": 0
+        },
+        {
+          "name": "Beni - Find it Secondhand",
+          "id": "efdgbhncnligcbloejoaemnfhjihkccj",
+          "category": "未知",
+          "users": 10000,
+          "delta": 0,
+          "pct": 0.0,
+          "ratings_delta": 0
+        },
+        {
+          "name": "Pebble - Digital Carbon Emissions Calculator",
+          "id": "oeamjgnkoelgkegbphiminanlbegaaga",
+          "category": "未知",
+          "users": 1000,
+          "delta": 0,
+          "pct": 0.0,
+          "ratings_delta": 0
+        },
+        {
+          "name": "Ecosia - The search engine that plants trees",
+          "id": "eedlgdlajadkbbjoobobefphmfkcchfk",
+          "category": "未知",
+          "users": 1000000,
+          "delta": 0,
+          "pct": 0.0,
+          "ratings_delta": 0
+        },
+        {
+          "name": "Clearya",
+          "id": "imenjneiobjaiopidanhnejjjaifdhcf",
+          "category": "未知",
+          "users": 10000,
+          "delta": 0,
+          "pct": 0.0,
+          "ratings_delta": 1
+        },
+        {
+          "name": "Earth View from Google Earth",
+          "id": "bhloflhklmhfpedakmangadcdofhnnoh",
+          "category": "未知",
+          "users": 600000,
+          "delta": 0,
+          "pct": 0.0,
+          "ratings_delta": 0
+        },
+        {
+          "name": "Ultimate Car Driving Game",
+          "id": "aomkpefnllinimbhddlfhelelngakbbn",
+          "category": "未知",
+          "users": 500000,
+          "delta": 0,
+          "pct": 0.0,
+          "ratings_delta": 2
+        },
+        {
+          "name": "Ambient light for YouTube™",
+          "id": "paponcgjfojgemddooebbgniglhkajkj",
+          "category": "未知",
+          "users": 2000000,
+          "delta": 0,
+          "pct": 0.0,
+          "ratings_delta": 7
+        },
+        {
+          "name": "Helix Fruit Jump Arcade Game",
+          "id": "jhegmncopobmnnmcdaobcepcamekoomb",
+          "category": "未知",
+          "users": 200000,
+          "delta": 0,
+          "pct": 0.0,
+          "ratings_delta": 0
+        },
+        {
+          "name": "Volume Master",
+          "id": "jghecgabfgfdldnmbfkhmffcabddioke",
+          "category": "未知",
+          "users": 7000000,
+          "delta": 0,
+          "pct": 0.0,
+          "ratings_delta": 0
+        },
+        {
+          "name": "Chat with all AI models (Gemini, Claude, DeepSeek…) & AI Agents | AITOPIA",
+          "id": "becfinhbfclcgokjlobojlnldbfillpf",
+          "category": "未知",
+          "users": 900000,
+          "delta": 0,
+          "pct": 0.0,
+          "ratings_delta": 0
+        },
+        {
+          "name": "BetterCampus (prev. BetterCanvas)",
+          "id": "cndibmoanboadcifjkjbdpjgfedanolh",
+          "category": "未知",
+          "users": 2000000,
+          "delta": 0,
+          "pct": 0.0,
+          "ratings_delta": 0
+        },
+        {
+          "name": "HARPA AI: Web Automation with ChatGPT, Claude, Gemini, Grok",
+          "id": "eanggfilgoajaocelnaflolkadkeghjp",
+          "category": "未知",
+          "users": 300000,
+          "delta": -100000,
+          "pct": -25.0,
+          "ratings_delta": 0
+        },
+        {
+          "name": "Offline Games - No Wifi Games",
+          "id": "cflakkfdifccmpjmakkjpignhgiebpkd",
+          "category": "未知",
+          "users": 100000,
+          "delta": -100000,
+          "pct": -50.0,
+          "ratings_delta": 4
+        }
+      ],
+      "by_pct": [
+        {
+          "name": "Sider: AI Sidebar with Chat & Browser Agent - ChatGPT, Claude, Gemini",
+          "id": "difoiogjjojoaoomphldepapgpbgkhkb",
+          "category": "未知",
+          "users": 5000000,
+          "delta": 0,
+          "pct": 0.0,
+          "ratings_delta": 100
+        },
+        {
+          "name": "Grammarly: AI Writing Assistant and Grammar Checker App",
+          "id": "kbfnbcaeplbcioakkpcpgfkobkghlhen",
+          "category": "未知",
+          "users": 40000000,
+          "delta": 0,
+          "pct": 0.0,
+          "ratings_delta": 0
+        },
+        {
+          "name": "Immersive Translate: AI Web, PDF & Video Translator",
+          "id": "bpoadfkcbjbfhfodiogcnhhhpibjhbnh",
+          "category": "未知",
+          "users": 3000000,
+          "delta": 0,
+          "pct": 0.0,
+          "ratings_delta": 100
+        },
+        {
+          "name": "Quillbot: AI Writing Assistant with Humanizer, Paraphraser & AI Detector",
+          "id": "iidnbdjijdkbmajdffnidomddglmieko",
+          "category": "未知",
+          "users": 6000000,
+          "delta": 0,
+          "pct": 0.0,
+          "ratings_delta": 0
+        },
+        {
+          "name": "DeepL: translate and write with AI",
+          "id": "cofdbpoegempjloogbagkncekinflcnj",
+          "category": "未知",
+          "users": 4000000,
+          "delta": 0,
+          "pct": 0.0,
+          "ratings_delta": 0
+        },
+        {
+          "name": "MaxAI: Ask AI anything as you browse (GPT, Gemini, Claude, Grok, etc.)",
+          "id": "mhnlakgilnojmhinhkckjpncpbhabphi",
+          "category": "未知",
+          "users": 700000,
+          "delta": 0,
+          "pct": 0.0,
+          "ratings_delta": 0
+        },
+        {
+          "name": "Eye Dropper",
+          "id": "hmdcmlfkchdmnmnmheododdhjedfccka",
+          "category": "未知",
+          "users": 1000000,
+          "delta": 0,
+          "pct": 0.0,
+          "ratings_delta": 0
+        },
+        {
+          "name": "JetBrains Grazie Writing Companion",
+          "id": "fonaoompfjljjllgccccgjnhnoghohgc",
+          "category": "未知",
+          "users": 10000,
+          "delta": 0,
+          "pct": 0.0,
+          "ratings_delta": 0
+        },
+        {
+          "name": "Wordtune: AI Paraphrasing and Grammar Tool",
+          "id": "nllcnknpjnininklegdoijpljgdjkijc",
+          "category": "未知",
+          "users": 1000000,
+          "delta": 0,
+          "pct": 0.0,
+          "ratings_delta": 0
+        },
+        {
+          "name": "Jetwriter AI: Reply Assistant for Email, WhatsApp, LinkedIn & More",
+          "id": "pdnenlnelpdomajfejgapbdpmjkfpjkp",
+          "category": "未知",
+          "users": 500000,
+          "delta": 0,
+          "pct": 0.0,
+          "ratings_delta": 0
+        },
+        {
+          "name": "Compose AI: AI-powered Writing Tool",
+          "id": "ddlbpiadoechcolndfeaonajmngmhblj",
+          "category": "未知",
+          "users": 300000,
+          "delta": 0,
+          "pct": 0.0,
+          "ratings_delta": 0
+        },
+        {
+          "name": "Google Translate",
+          "id": "aapbdbdomjkkjkaonfhkkikfgjllcleb",
+          "category": "未知",
+          "users": 39000000,
+          "delta": 0,
+          "pct": 0.0,
+          "ratings_delta": 0
+        },
+        {
+          "name": "Shazam: Find song names from your browser",
+          "id": "mmioliijnhnoblpgimnlajmefafdfilb",
+          "category": "未知",
+          "users": 5000000,
+          "delta": 0,
+          "pct": 0.0,
+          "ratings_delta": 0
+        },
+        {
+          "name": "Adobe Photoshop",
+          "id": "kjchkpkjpiloipaonppkmepcbhcncedo",
+          "category": "未知",
+          "users": 800000,
+          "delta": 0,
+          "pct": 0.0,
+          "ratings_delta": 1
+        },
+        {
+          "name": "Click and Clean",
+          "id": "mgngmngjioknlgjjaiiamcdbahombpfb",
+          "category": "未知",
+          "users": 100000,
+          "delta": 0,
+          "pct": 0.0,
+          "ratings_delta": 1
+        },
+        {
+          "name": "Canva Chrome Extension",
+          "id": "bjegfnhaogjfneindkaobkliokknbnfn",
+          "category": "未知",
+          "users": 100000,
+          "delta": 0,
+          "pct": 0.0,
+          "ratings_delta": 0
+        },
+        {
+          "name": "Faircado - Second hand shopping",
+          "id": "gngckpdhcngilcedefiiiapkhocojghm",
+          "category": "未知",
+          "users": 7000,
+          "delta": 0,
+          "pct": 0.0,
+          "ratings_delta": 0
+        },
+        {
+          "name": "Beni - Find it Secondhand",
+          "id": "efdgbhncnligcbloejoaemnfhjihkccj",
+          "category": "未知",
+          "users": 10000,
+          "delta": 0,
+          "pct": 0.0,
+          "ratings_delta": 0
+        },
+        {
+          "name": "Pebble - Digital Carbon Emissions Calculator",
+          "id": "oeamjgnkoelgkegbphiminanlbegaaga",
+          "category": "未知",
+          "users": 1000,
+          "delta": 0,
+          "pct": 0.0,
+          "ratings_delta": 0
+        },
+        {
+          "name": "Ecosia - The search engine that plants trees",
+          "id": "eedlgdlajadkbbjoobobefphmfkcchfk",
+          "category": "未知",
+          "users": 1000000,
+          "delta": 0,
+          "pct": 0.0,
+          "ratings_delta": 0
+        },
+        {
+          "name": "Clearya",
+          "id": "imenjneiobjaiopidanhnejjjaifdhcf",
+          "category": "未知",
+          "users": 10000,
+          "delta": 0,
+          "pct": 0.0,
+          "ratings_delta": 1
+        },
+        {
+          "name": "Earth View from Google Earth",
+          "id": "bhloflhklmhfpedakmangadcdofhnnoh",
+          "category": "未知",
+          "users": 600000,
+          "delta": 0,
+          "pct": 0.0,
+          "ratings_delta": 0
+        },
+        {
+          "name": "Ultimate Car Driving Game",
+          "id": "aomkpefnllinimbhddlfhelelngakbbn",
+          "category": "未知",
+          "users": 500000,
+          "delta": 0,
+          "pct": 0.0,
+          "ratings_delta": 2
+        },
+        {
+          "name": "Ambient light for YouTube™",
+          "id": "paponcgjfojgemddooebbgniglhkajkj",
+          "category": "未知",
+          "users": 2000000,
+          "delta": 0,
+          "pct": 0.0,
+          "ratings_delta": 7
+        },
+        {
+          "name": "Helix Fruit Jump Arcade Game",
+          "id": "jhegmncopobmnnmcdaobcepcamekoomb",
+          "category": "未知",
+          "users": 200000,
+          "delta": 0,
+          "pct": 0.0,
+          "ratings_delta": 0
+        },
+        {
+          "name": "Volume Master",
+          "id": "jghecgabfgfdldnmbfkhmffcabddioke",
+          "category": "未知",
+          "users": 7000000,
+          "delta": 0,
+          "pct": 0.0,
+          "ratings_delta": 0
+        },
+        {
+          "name": "Chat with all AI models (Gemini, Claude, DeepSeek…) & AI Agents | AITOPIA",
+          "id": "becfinhbfclcgokjlobojlnldbfillpf",
+          "category": "未知",
+          "users": 900000,
+          "delta": 0,
+          "pct": 0.0,
+          "ratings_delta": 0
+        },
+        {
+          "name": "BetterCampus (prev. BetterCanvas)",
+          "id": "cndibmoanboadcifjkjbdpjgfedanolh",
+          "category": "未知",
+          "users": 2000000,
+          "delta": 0,
+          "pct": 0.0,
+          "ratings_delta": 0
+        },
+        {
+          "name": "HARPA AI: Web Automation with ChatGPT, Claude, Gemini, Grok",
+          "id": "eanggfilgoajaocelnaflolkadkeghjp",
+          "category": "未知",
+          "users": 300000,
+          "delta": -100000,
+          "pct": -25.0,
+          "ratings_delta": 0
+        },
+        {
+          "name": "Offline Games - No Wifi Games",
+          "id": "cflakkfdifccmpjmakkjpignhgiebpkd",
+          "category": "未知",
+          "users": 100000,
+          "delta": -100000,
+          "pct": -50.0,
+          "ratings_delta": 4
+        }
+      ]
     },
     "30": {
-      "baseline": "2026-11-12",
+      "baseline": "2026-11-13",
       "matched": 0,
       "by_delta": [],
       "by_pct": []
     },
     "90": {
-      "baseline": "2026-09-13",
+      "baseline": "2026-09-14",
       "matched": 0,
       "by_delta": [],
       "by_pct": []
@@ -34,13 +577,13 @@
       "discovery": {
         "未知": 16
       },
-      "growth": {},
-      "matched": {},
+      "growth": {
+        "未知": -200000
+      },
+      "matched": {
+        "未知": 30
+      },
       "launch_days": [
-        [
-          "2026-12-06",
-          0
-        ],
         [
           "2026-12-07",
           0
@@ -63,6 +606,10 @@
         ],
         [
           "2026-12-12",
+          0
+        ],
+        [
+          "2026-12-13",
           0
         ]
       ],
@@ -90,6 +637,10 @@
         [
           "2026-12-12",
           0
+        ],
+        [
+          "2026-12-13",
+          0
         ]
       ]
     },
@@ -101,10 +652,6 @@
       "growth": {},
       "matched": {},
       "launch_days": [
-        [
-          "2026-11-13",
-          0
-        ],
         [
           "2026-11-14",
           0
@@ -220,6 +767,10 @@
         [
           "2026-12-12",
           0
+        ],
+        [
+          "2026-12-13",
+          0
         ]
       ],
       "discovery_days": [
@@ -246,6 +797,10 @@
         [
           "2026-12-12",
           0
+        ],
+        [
+          "2026-12-13",
+          0
         ]
       ]
     },
@@ -257,10 +812,6 @@
       "growth": {},
       "matched": {},
       "launch_days": [
-        [
-          "2026-09-14",
-          0
-        ],
         [
           "2026-09-15",
           0
@@ -616,6 +1167,10 @@
         [
           "2026-12-12",
           0
+        ],
+        [
+          "2026-12-13",
+          0
         ]
       ],
       "discovery_days": [
@@ -641,6 +1196,10 @@
         ],
         [
           "2026-12-12",
+          0
+        ],
+        [
+          "2026-12-13",
           0
         ]
       ]
@@ -675,6 +1234,10 @@
     [
       "2026-12-12",
       121138000
+    ],
+    [
+      "2026-12-13",
+      121138000
     ]
   ],
   "cohort": 30,
@@ -686,8 +1249,8 @@
       "users_display": "5M",
       "users": 5000000,
       "rating": 4.9,
-      "ratings_display": "114.8K",
-      "ratings_count": 114800,
+      "ratings_display": "114.9K",
+      "ratings_count": 114900,
       "category": null,
       "published_date": null,
       "published_source": null,
@@ -718,13 +1281,13 @@
       "users_display": "3M",
       "users": 3000000,
       "rating": 4.5,
-      "ratings_display": "3.3K",
-      "ratings_count": 3300,
+      "ratings_display": "3.4K",
+      "ratings_count": 3400,
       "category": null,
       "published_date": null,
       "published_source": null,
-      "updated": "November 20, 2026",
-      "version": "1.35.4",
+      "updated": "December 13, 2026",
+      "version": "1.36.4",
       "first_seen": "2026-12-06"
     },
     {
@@ -845,14 +1408,14 @@
       "url": "https://chromewebstore.google.com/detail/jetwriter-ai-reply-assist/pdnenlnelpdomajfejgapbdpmjkfpjkp",
       "users_display": "500K",
       "users": 500000,
-      "rating": 4.1,
+      "rating": 4.2,
       "ratings_display": "1.4K",
       "ratings_count": 1400,
       "category": null,
       "published_date": null,
       "published_source": null,
-      "updated": "December 11, 2026",
-      "version": "2026.12.11",
+      "updated": "December 13, 2026",
+      "version": "2026.12.13",
       "first_seen": "2026-12-06"
     },
     {
@@ -1022,8 +1585,8 @@
       "users_display": "10K",
       "users": 10000,
       "rating": 5.0,
-      "ratings_display": "24",
-      "ratings_count": 24,
+      "ratings_display": "25",
+      "ratings_count": 25,
       "category": null,
       "published_date": null,
       "published_source": null,
@@ -1070,8 +1633,8 @@
       "users_display": "100K",
       "users": 100000,
       "rating": 4.2,
-      "ratings_display": "219",
-      "ratings_count": 219,
+      "ratings_display": "222",
+      "ratings_count": 222,
       "category": null,
       "published_date": null,
       "published_source": null,
@@ -1110,22 +1673,6 @@
       "updated": "November 15, 2025",
       "version": "2.38.17",
       "first_seen": "2026-12-06"
-    },
-    {
-      "id": "iginnfkhmmfhlkagcmpgofnjhanpmklb",
-      "name": "Boxel Rebound",
-      "url": "https://chromewebstore.google.com/detail/boxel-rebound/iginnfkhmmfhlkagcmpgofnjhanpmklb",
-      "users_display": "1M",
-      "users": 1000000,
-      "rating": 4.5,
-      "ratings_display": "8.6K",
-      "ratings_count": 8600,
-      "category": null,
-      "published_date": null,
-      "published_source": null,
-      "updated": "October 28, 2025",
-      "version": "1.8.0.8",
-      "first_seen": "2026-12-10"
     },
     {
       "id": "oppflpnigmhkldmdmmbnopidlhahanji",
@@ -1176,6 +1723,22 @@
       "first_seen": "2026-12-06"
     },
     {
+      "id": "iginnfkhmmfhlkagcmpgofnjhanpmklb",
+      "name": "Boxel Rebound",
+      "url": "https://chromewebstore.google.com/detail/boxel-rebound/iginnfkhmmfhlkagcmpgofnjhanpmklb",
+      "users_display": "1M",
+      "users": 1000000,
+      "rating": 4.5,
+      "ratings_display": "8.6K",
+      "ratings_count": 8600,
+      "category": null,
+      "published_date": null,
+      "published_source": null,
+      "updated": "October 28, 2025",
+      "version": "1.8.0.8",
+      "first_seen": "2026-12-10"
+    },
+    {
       "id": "mjjgmlmpeaikcaajghilhnioimmaibon",
       "name": "Boxel 3D",
       "url": "https://chromewebstore.google.com/detail/boxel-3d/mjjgmlmpeaikcaajghilhnioimmaibon",
@@ -1224,22 +1787,6 @@
       "first_seen": "2026-12-06"
     },
     {
-      "id": "fdpohaocaechififmbbbbbknoalclacl",
-      "name": "GoFullPage - Full Page Screen Capture",
-      "url": "https://chromewebstore.google.com/detail/gofullpage-full-page-scre/fdpohaocaechififmbbbbbknoalclacl",
-      "users_display": "11M",
-      "users": 11000000,
-      "rating": 4.9,
-      "ratings_display": "85.3K",
-      "ratings_count": 85300,
-      "category": null,
-      "published_date": null,
-      "published_source": null,
-      "updated": "December 11, 2026",
-      "version": "8.13",
-      "first_seen": "2026-12-08"
-    },
-    {
       "id": "ifjleokejkklabhcfhppncfdbkmakhdp",
       "name": "RoAvatar - Roblox Avatar Editor Improved",
       "url": "https://chromewebstore.google.com/detail/roavatar-roblox-avatar-ed/ifjleokejkklabhcfhppncfdbkmakhdp",
@@ -1269,6 +1816,22 @@
       "published_source": null,
       "updated": "August 24, 2023",
       "version": "1.0.8",
+      "first_seen": "2026-12-08"
+    },
+    {
+      "id": "fdpohaocaechififmbbbbbknoalclacl",
+      "name": "GoFullPage - Full Page Screen Capture",
+      "url": "https://chromewebstore.google.com/detail/gofullpage-full-page-scre/fdpohaocaechififmbbbbbknoalclacl",
+      "users_display": "11M",
+      "users": 11000000,
+      "rating": 4.9,
+      "ratings_display": "85.3K",
+      "ratings_count": 85300,
+      "category": null,
+      "published_date": null,
+      "published_source": null,
+      "updated": "December 11, 2026",
+      "version": "8.13",
       "first_seen": "2026-12-08"
     },
     {
