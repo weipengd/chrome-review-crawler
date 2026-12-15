@@ -8,13 +8,23 @@
     "2026-12-11",
     "2026-12-12",
     "2026-12-13",
-    "2026-12-14"
+    "2026-12-14",
+    "2026-12-15"
   ],
   "growth": {
     "7": {
-      "baseline": "2026-12-07",
-      "matched": 28,
+      "baseline": "2026-12-08",
+      "matched": 36,
       "by_delta": [
+        {
+          "name": "Claude Project Downloader: Export Claude Projects, Files & Chats to ZIP/PDF",
+          "id": "leinefcadopiegfdgjddoilofknckkgh",
+          "category": "未知",
+          "users": 10000,
+          "delta": 1000,
+          "pct": 11.11,
+          "ratings_delta": 4
+        },
         {
           "name": "Sider: AI Sidebar with Chat & Browser Agent - ChatGPT, Claude, Gemini",
           "id": "difoiogjjojoaoomphldepapgpbgkhkb",
@@ -139,7 +149,7 @@
           "users": 800000,
           "delta": 0,
           "pct": 0.0,
-          "ratings_delta": 1
+          "ratings_delta": 2
         },
         {
           "name": "Click and Clean",
@@ -148,7 +158,7 @@
           "users": 100000,
           "delta": 0,
           "pct": 0.0,
-          "ratings_delta": 1
+          "ratings_delta": 0
         },
         {
           "name": "Canva Chrome Extension",
@@ -211,7 +221,16 @@
           "users": 500000,
           "delta": 0,
           "pct": 0.0,
-          "ratings_delta": 2
+          "ratings_delta": 3
+        },
+        {
+          "name": "Dark Reader",
+          "id": "eimadpbcbfnmbkopoojfekhnkhdbieeh",
+          "category": "未知",
+          "users": 7000000,
+          "delta": 0,
+          "pct": 0.0,
+          "ratings_delta": 0
         },
         {
           "name": "Ambient light for YouTube™",
@@ -220,13 +239,31 @@
           "users": 2000000,
           "delta": 0,
           "pct": 0.0,
-          "ratings_delta": 5
+          "ratings_delta": 6
         },
         {
           "name": "Volume Master",
           "id": "jghecgabfgfdldnmbfkhmffcabddioke",
           "category": "未知",
           "users": 7000000,
+          "delta": 0,
+          "pct": 0.0,
+          "ratings_delta": 100
+        },
+        {
+          "name": "Monica: All-In-One AI Assist & Smartest AI Agent",
+          "id": "ofpnmcalabcbjgholdjcjblkibolbppb",
+          "category": "未知",
+          "users": 3000000,
+          "delta": 0,
+          "pct": 0.0,
+          "ratings_delta": 0
+        },
+        {
+          "name": "Tiny Tycoon",
+          "id": "bamdkjfjhhnjcgcjmmjdnncpglihepoi",
+          "category": "未知",
+          "users": 200000,
           "delta": 0,
           "pct": 0.0,
           "ratings_delta": 0
@@ -239,6 +276,33 @@
           "delta": 0,
           "pct": 0.0,
           "ratings_delta": 0
+        },
+        {
+          "name": "GoFullPage - Full Page Screen Capture",
+          "id": "fdpohaocaechififmbbbbbknoalclacl",
+          "category": "未知",
+          "users": 11000000,
+          "delta": 0,
+          "pct": 0.0,
+          "ratings_delta": 100
+        },
+        {
+          "name": "YouTube Summary with ChatGPT & Claude",
+          "id": "nmmicjeknamkfloonkhhcjmomieiodli",
+          "category": "未知",
+          "users": 2000000,
+          "delta": 0,
+          "pct": 0.0,
+          "ratings_delta": 0
+        },
+        {
+          "name": "Full Page Screenshot & PDF - Screen Capture by FireShot",
+          "id": "mcbpblocgmgfnpjjppndjkmgjaogfceg",
+          "category": "未知",
+          "users": 3000000,
+          "delta": 0,
+          "pct": 0.0,
+          "ratings_delta": 100
         },
         {
           "name": "Pebble - Digital Carbon Emissions Calculator",
@@ -265,11 +329,29 @@
           "users": 100000,
           "delta": -100000,
           "pct": -50.0,
+          "ratings_delta": 1
+        },
+        {
+          "name": "Boxel 3D",
+          "id": "mjjgmlmpeaikcaajghilhnioimmaibon",
+          "category": "未知",
+          "users": 400000,
+          "delta": -100000,
+          "pct": -20.0,
           "ratings_delta": 0
         }
       ],
       "by_pct": [
         {
+          "name": "Claude Project Downloader: Export Claude Projects, Files & Chats to ZIP/PDF",
+          "id": "leinefcadopiegfdgjddoilofknckkgh",
+          "category": "未知",
+          "users": 10000,
+          "delta": 1000,
+          "pct": 11.11,
+          "ratings_delta": 4
+        },
+        {
           "name": "Sider: AI Sidebar with Chat & Browser Agent - ChatGPT, Claude, Gemini",
           "id": "difoiogjjojoaoomphldepapgpbgkhkb",
           "category": "未知",
@@ -393,7 +475,7 @@
           "users": 800000,
           "delta": 0,
           "pct": 0.0,
-          "ratings_delta": 1
+          "ratings_delta": 2
         },
         {
           "name": "Click and Clean",
@@ -402,7 +484,7 @@
           "users": 100000,
           "delta": 0,
           "pct": 0.0,
-          "ratings_delta": 1
+          "ratings_delta": 0
         },
         {
           "name": "Canva Chrome Extension",
@@ -465,7 +547,16 @@
           "users": 500000,
           "delta": 0,
           "pct": 0.0,
-          "ratings_delta": 2
+          "ratings_delta": 3
+        },
+        {
+          "name": "Dark Reader",
+          "id": "eimadpbcbfnmbkopoojfekhnkhdbieeh",
+          "category": "未知",
+          "users": 7000000,
+          "delta": 0,
+          "pct": 0.0,
+          "ratings_delta": 0
         },
         {
           "name": "Ambient light for YouTube™",
@@ -474,13 +565,31 @@
           "users": 2000000,
           "delta": 0,
           "pct": 0.0,
-          "ratings_delta": 5
+          "ratings_delta": 6
         },
         {
           "name": "Volume Master",
           "id": "jghecgabfgfdldnmbfkhmffcabddioke",
           "category": "未知",
           "users": 7000000,
+          "delta": 0,
+          "pct": 0.0,
+          "ratings_delta": 100
+        },
+        {
+          "name": "Monica: All-In-One AI Assist & Smartest AI Agent",
+          "id": "ofpnmcalabcbjgholdjcjblkibolbppb",
+          "category": "未知",
+          "users": 3000000,
+          "delta": 0,
+          "pct": 0.0,
+          "ratings_delta": 0
+        },
+        {
+          "name": "Tiny Tycoon",
+          "id": "bamdkjfjhhnjcgcjmmjdnncpglihepoi",
+          "category": "未知",
+          "users": 200000,
           "delta": 0,
           "pct": 0.0,
           "ratings_delta": 0
@@ -492,6 +601,42 @@
           "users": 900000,
           "delta": 0,
           "pct": 0.0,
+          "ratings_delta": 0
+        },
+        {
+          "name": "GoFullPage - Full Page Screen Capture",
+          "id": "fdpohaocaechififmbbbbbknoalclacl",
+          "category": "未知",
+          "users": 11000000,
+          "delta": 0,
+          "pct": 0.0,
+          "ratings_delta": 100
+        },
+        {
+          "name": "YouTube Summary with ChatGPT & Claude",
+          "id": "nmmicjeknamkfloonkhhcjmomieiodli",
+          "category": "未知",
+          "users": 2000000,
+          "delta": 0,
+          "pct": 0.0,
+          "ratings_delta": 0
+        },
+        {
+          "name": "Full Page Screenshot & PDF - Screen Capture by FireShot",
+          "id": "mcbpblocgmgfnpjjppndjkmgjaogfceg",
+          "category": "未知",
+          "users": 3000000,
+          "delta": 0,
+          "pct": 0.0,
+          "ratings_delta": 100
+        },
+        {
+          "name": "Boxel 3D",
+          "id": "mjjgmlmpeaikcaajghilhnioimmaibon",
+          "category": "未知",
+          "users": 400000,
+          "delta": -100000,
+          "pct": -20.0,
           "ratings_delta": 0
         },
         {
@@ -519,18 +664,18 @@
           "users": 100000,
           "delta": -100000,
           "pct": -50.0,
-          "ratings_delta": 0
+          "ratings_delta": 1
         }
       ]
     },
     "30": {
-      "baseline": "2026-11-14",
+      "baseline": "2026-11-15",
       "matched": 0,
       "by_delta": [],
       "by_pct": []
     },
     "90": {
-      "baseline": "2026-09-15",
+      "baseline": "2026-09-16",
       "matched": 0,
       "by_delta": [],
       "by_pct": []
@@ -540,19 +685,15 @@
     "7": {
       "launch": {},
       "discovery": {
-        "未知": 17
+        "未知": 10
       },
       "growth": {
-        "未知": -201000
+        "未知": -300000
       },
       "matched": {
-        "未知": 28
+        "未知": 36
       },
       "launch_days": [
-        [
-          "2026-12-08",
-          0
-        ],
         [
           "2026-12-09",
           0
@@ -576,13 +717,13 @@
         [
           "2026-12-14",
           0
+        ],
+        [
+          "2026-12-15",
+          0
         ]
       ],
       "discovery_days": [
-        [
-          "2026-12-08",
-          9
-        ],
         [
           "2026-12-09",
           3
@@ -606,21 +747,21 @@
         [
           "2026-12-14",
           2
+        ],
+        [
+          "2026-12-15",
+          2
         ]
       ]
     },
     "30": {
       "launch": {},
       "discovery": {
-        "未知": 18
+        "未知": 20
       },
       "growth": {},
       "matched": {},
       "launch_days": [
-        [
-          "2026-11-15",
-          0
-        ],
         [
           "2026-11-16",
           0
@@ -736,6 +877,10 @@
         [
           "2026-12-14",
           0
+        ],
+        [
+          "2026-12-15",
+          0
         ]
       ],
       "discovery_days": [
@@ -770,21 +915,21 @@
         [
           "2026-12-14",
           2
+        ],
+        [
+          "2026-12-15",
+          2
         ]
       ]
     },
     "90": {
       "launch": {},
       "discovery": {
-        "未知": 18
+        "未知": 20
       },
       "growth": {},
       "matched": {},
       "launch_days": [
-        [
-          "2026-09-16",
-          0
-        ],
         [
           "2026-09-17",
           0
@@ -1140,6 +1285,10 @@
         [
           "2026-12-14",
           0
+        ],
+        [
+          "2026-12-15",
+          0
         ]
       ],
       "discovery_days": [
@@ -1173,6 +1322,10 @@
         ],
         [
           "2026-12-14",
+          2
+        ],
+        [
+          "2026-12-15",
           2
         ]
       ]
@@ -1214,6 +1367,10 @@
     ],
     [
       "2026-12-14",
+      118938000
+    ],
+    [
+      "2026-12-15",
       118938000
     ]
   ],
@@ -1263,8 +1420,8 @@
       "category": null,
       "published_date": null,
       "published_source": null,
-      "updated": "December 13, 2026",
-      "version": "1.36.4",
+      "updated": "December 15, 2026",
+      "version": "1.36.5",
       "first_seen": "2026-12-06"
     },
     {
@@ -1450,8 +1607,8 @@
       "users_display": "800K",
       "users": 800000,
       "rating": 4.0,
-      "ratings_display": "312",
-      "ratings_count": 312,
+      "ratings_display": "313",
+      "ratings_count": 313,
       "category": null,
       "published_date": null,
       "published_source": null,
@@ -1594,8 +1751,8 @@
       "users_display": "500K",
       "users": 500000,
       "rating": 4.4,
-      "ratings_display": "333",
-      "ratings_count": 333,
+      "ratings_display": "334",
+      "ratings_count": 334,
       "category": null,
       "published_date": null,
       "published_source": null,
@@ -1610,13 +1767,13 @@
       "users_display": "100K",
       "users": 100000,
       "rating": 4.2,
-      "ratings_display": "219",
-      "ratings_count": 219,
+      "ratings_display": "220",
+      "ratings_count": 220,
       "category": null,
       "published_date": null,
       "published_source": null,
-      "updated": "December 14, 2026",
-      "version": "3.1.0",
+      "updated": "December 15, 2026",
+      "version": "3.1.1",
       "first_seen": "2026-12-06"
     },
     {
@@ -1642,8 +1799,8 @@
       "users_display": "2M",
       "users": 2000000,
       "rating": 4.9,
-      "ratings_display": "733",
-      "ratings_count": 733,
+      "ratings_display": "735",
+      "ratings_count": 735,
       "category": null,
       "published_date": null,
       "published_source": null,
@@ -1652,36 +1809,36 @@
       "first_seen": "2026-12-06"
     },
     {
+      "id": "oppflpnigmhkldmdmmbnopidlhahanji",
+      "name": "Snake",
+      "url": "https://chromewebstore.google.com/detail/snake/oppflpnigmhkldmdmmbnopidlhahanji",
+      "users_display": "400K",
+      "users": 400000,
+      "rating": 4.5,
+      "ratings_display": "134",
+      "ratings_count": 134,
+      "category": null,
+      "published_date": null,
+      "published_source": null,
+      "updated": "August 8, 2026",
+      "version": "2.2.40",
+      "first_seen": "2026-12-10"
+    },
+    {
       "id": "jghecgabfgfdldnmbfkhmffcabddioke",
       "name": "Volume Master",
       "url": "https://chromewebstore.google.com/detail/volume-master/jghecgabfgfdldnmbfkhmffcabddioke",
       "users_display": "7M",
       "users": 7000000,
       "rating": 4.8,
-      "ratings_display": "50.1K",
-      "ratings_count": 50100,
+      "ratings_display": "50.2K",
+      "ratings_count": 50200,
       "category": null,
       "published_date": null,
       "published_source": null,
       "updated": "April 14, 2025",
       "version": "2.4.0",
       "first_seen": "2026-12-06"
-    },
-    {
-      "id": "iginnfkhmmfhlkagcmpgofnjhanpmklb",
-      "name": "Boxel Rebound",
-      "url": "https://chromewebstore.google.com/detail/boxel-rebound/iginnfkhmmfhlkagcmpgofnjhanpmklb",
-      "users_display": "1M",
-      "users": 1000000,
-      "rating": 4.5,
-      "ratings_display": "8.6K",
-      "ratings_count": 8600,
-      "category": null,
-      "published_date": null,
-      "published_source": null,
-      "updated": "October 28, 2025",
-      "version": "1.8.0.8",
-      "first_seen": "2026-12-10"
     },
     {
       "id": "mjjgmlmpeaikcaajghilhnioimmaibon",
@@ -1716,6 +1873,22 @@
       "first_seen": "2026-12-08"
     },
     {
+      "id": "bamdkjfjhhnjcgcjmmjdnncpglihepoi",
+      "name": "Tiny Tycoon",
+      "url": "https://chromewebstore.google.com/detail/tiny-tycoon/bamdkjfjhhnjcgcjmmjdnncpglihepoi",
+      "users_display": "200K",
+      "users": 200000,
+      "rating": 4.7,
+      "ratings_display": "2.4K",
+      "ratings_count": 2400,
+      "category": null,
+      "published_date": null,
+      "published_source": null,
+      "updated": "August 24, 2023",
+      "version": "1.0.8",
+      "first_seen": "2026-12-08"
+    },
+    {
       "id": "becfinhbfclcgokjlobojlnldbfillpf",
       "name": "Chat with all AI models (Gemini, Claude, DeepSeek…) & AI Agents | AITOPIA",
       "url": "https://chromewebstore.google.com/detail/chat-with-all-ai-models-g/becfinhbfclcgokjlobojlnldbfillpf",
@@ -1738,8 +1911,8 @@
       "users_display": "20K",
       "users": 20000,
       "rating": 4.5,
-      "ratings_display": "36",
-      "ratings_count": 36,
+      "ratings_display": "40",
+      "ratings_count": 40,
       "category": null,
       "published_date": null,
       "published_source": null,
@@ -1748,20 +1921,20 @@
       "first_seen": "2026-12-09"
     },
     {
-      "id": "bamdkjfjhhnjcgcjmmjdnncpglihepoi",
-      "name": "Tiny Tycoon",
-      "url": "https://chromewebstore.google.com/detail/tiny-tycoon/bamdkjfjhhnjcgcjmmjdnncpglihepoi",
-      "users_display": "200K",
-      "users": 200000,
-      "rating": 4.7,
-      "ratings_display": "2.4K",
-      "ratings_count": 2400,
+      "id": "iknoeobkamkodhjpieieelgaechlkeaj",
+      "name": "AIPRM for Claude",
+      "url": "https://chromewebstore.google.com/detail/aiprm-for-claude/iknoeobkamkodhjpieieelgaechlkeaj",
+      "users_display": "30K",
+      "users": 30000,
+      "rating": 3.5,
+      "ratings_display": "17",
+      "ratings_count": 17,
       "category": null,
       "published_date": null,
       "published_source": null,
-      "updated": "August 24, 2023",
-      "version": "1.0.8",
-      "first_seen": "2026-12-08"
+      "updated": "December 11, 2026",
+      "version": "1.4.12.3",
+      "first_seen": "2026-12-15"
     },
     {
       "id": "fdpohaocaechififmbbbbbknoalclacl",
@@ -1783,11 +1956,11 @@
       "id": "leinefcadopiegfdgjddoilofknckkgh",
       "name": "Claude Project Downloader: Export Claude Projects, Files & Chats to ZIP/PDF",
       "url": "https://chromewebstore.google.com/detail/claude-project-downloader/leinefcadopiegfdgjddoilofknckkgh",
-      "users_display": "9K",
-      "users": 9000,
+      "users_display": "10K",
+      "users": 10000,
       "rating": 4.9,
-      "ratings_display": "41",
-      "ratings_count": 41,
+      "ratings_display": "43",
+      "ratings_count": 43,
       "category": null,
       "published_date": null,
       "published_source": null,
@@ -1801,7 +1974,7 @@
       "url": "https://chromewebstore.google.com/detail/youtube-summary-with-chat/nmmicjeknamkfloonkhhcjmomieiodli",
       "users_display": "2M",
       "users": 2000000,
-      "rating": 4.2,
+      "rating": 4.3,
       "ratings_display": "4.2K",
       "ratings_count": 4200,
       "category": null,
@@ -1828,38 +2001,22 @@
       "first_seen": "2026-12-08"
     },
     {
-      "id": "dkdnancajokhfclpjpplkhlkbhaeejob",
-      "name": "Claude QoL - Branching, Export, Search & more",
-      "url": "https://chromewebstore.google.com/detail/claude-qol-branching-expo/dkdnancajokhfclpjpplkhlkbhaeejob",
-      "users_display": "10K",
-      "users": 10000,
-      "rating": 4.8,
-      "ratings_display": "52",
-      "ratings_count": 52,
-      "category": null,
-      "published_date": null,
-      "published_source": null,
-      "updated": "December 10, 2026",
-      "version": "3.4.1",
-      "first_seen": "2026-12-14"
-    },
-    {
-      "id": "mlifbfmeoafhcccmppaolojdglcbkdkg",
-      "name": "TTV AB - Lightweight, powerful ad blocker for Twitch.tv",
-      "url": "https://chromewebstore.google.com/detail/ttv-ab-lightweight-powerf/mlifbfmeoafhcccmppaolojdglcbkdkg",
+      "id": "dopdchianoijndklgjkckfcpdoaabcab",
+      "name": "Picture-In-Picture For Chrome",
+      "url": "https://chromewebstore.google.com/detail/picture-in-picture-for-ch/dopdchianoijndklgjkckfcpdoaabcab",
       "users_display": "30K",
       "users": 30000,
-      "rating": 4.1,
-      "ratings_display": "93",
-      "ratings_count": 93,
+      "rating": 4.5,
+      "ratings_display": "39",
+      "ratings_count": 39,
       "category": null,
       "published_date": null,
       "published_source": null,
-      "updated": "December 14, 2026",
-      "version": "42.0.0",
-      "first_seen": "2026-12-14"
+      "updated": "June 26, 2026",
+      "version": "1.2",
+      "first_seen": "2026-12-15"
     }
   ],
   "verified_launch_count": 0,
-  "catalog_count": 58
+  "catalog_count": 60
 }
