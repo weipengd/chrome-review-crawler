@@ -9,12 +9,13 @@
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
   ],
   "growth": {
     "7": {
-      "baseline": "2026-12-08",
-      "matched": 36,
+      "baseline": "2026-12-09",
+      "matched": 37,
       "by_delta": [
         {
           "name": "Claude Project Downloader: Export Claude Projects, Files & Chats to ZIP/PDF",
@@ -221,7 +222,16 @@
           "users": 500000,
           "delta": 0,
           "pct": 0.0,
-          "ratings_delta": 3
+          "ratings_delta": 2
+        },
+        {
+          "name": "Ambient light for YouTube™",
+          "id": "paponcgjfojgemddooebbgniglhkajkj",
+          "category": "未知",
+          "users": 2000000,
+          "delta": 0,
+          "pct": 0.0,
+          "ratings_delta": 5
         },
         {
           "name": "Dark Reader",
@@ -233,13 +243,13 @@
           "ratings_delta": 0
         },
         {
-          "name": "Ambient light for YouTube™",
-          "id": "paponcgjfojgemddooebbgniglhkajkj",
+          "name": "Helix Fruit Jump Arcade Game",
+          "id": "jhegmncopobmnnmcdaobcepcamekoomb",
           "category": "未知",
-          "users": 2000000,
+          "users": 200000,
           "delta": 0,
           "pct": 0.0,
-          "ratings_delta": 6
+          "ratings_delta": 0
         },
         {
           "name": "Volume Master",
@@ -249,6 +259,15 @@
           "delta": 0,
           "pct": 0.0,
           "ratings_delta": 100
+        },
+        {
+          "name": "Boxel 3D",
+          "id": "mjjgmlmpeaikcaajghilhnioimmaibon",
+          "category": "未知",
+          "users": 400000,
+          "delta": 0,
+          "pct": 0.0,
+          "ratings_delta": 0
         },
         {
           "name": "Monica: All-In-One AI Assist & Smartest AI Agent",
@@ -287,22 +306,13 @@
           "ratings_delta": 100
         },
         {
-          "name": "YouTube Summary with ChatGPT & Claude",
-          "id": "nmmicjeknamkfloonkhhcjmomieiodli",
+          "name": "BetterCampus (prev. BetterCanvas)",
+          "id": "cndibmoanboadcifjkjbdpjgfedanolh",
           "category": "未知",
           "users": 2000000,
           "delta": 0,
           "pct": 0.0,
           "ratings_delta": 0
-        },
-        {
-          "name": "Full Page Screenshot & PDF - Screen Capture by FireShot",
-          "id": "mcbpblocgmgfnpjjppndjkmgjaogfceg",
-          "category": "未知",
-          "users": 3000000,
-          "delta": 0,
-          "pct": 0.0,
-          "ratings_delta": 100
         },
         {
           "name": "Pebble - Digital Carbon Emissions Calculator",
@@ -332,12 +342,12 @@
           "ratings_delta": 1
         },
         {
-          "name": "Boxel 3D",
-          "id": "mjjgmlmpeaikcaajghilhnioimmaibon",
+          "name": "Tab Manager by Workona",
+          "id": "ailcmbgekjpnablpdkmaaccecekgdhlh",
           "category": "未知",
-          "users": 400000,
+          "users": 100000,
           "delta": -100000,
-          "pct": -20.0,
+          "pct": -50.0,
           "ratings_delta": 0
         }
       ],
@@ -547,7 +557,16 @@
           "users": 500000,
           "delta": 0,
           "pct": 0.0,
-          "ratings_delta": 3
+          "ratings_delta": 2
+        },
+        {
+          "name": "Ambient light for YouTube™",
+          "id": "paponcgjfojgemddooebbgniglhkajkj",
+          "category": "未知",
+          "users": 2000000,
+          "delta": 0,
+          "pct": 0.0,
+          "ratings_delta": 5
         },
         {
           "name": "Dark Reader",
@@ -559,13 +578,13 @@
           "ratings_delta": 0
         },
         {
-          "name": "Ambient light for YouTube™",
-          "id": "paponcgjfojgemddooebbgniglhkajkj",
+          "name": "Helix Fruit Jump Arcade Game",
+          "id": "jhegmncopobmnnmcdaobcepcamekoomb",
           "category": "未知",
-          "users": 2000000,
+          "users": 200000,
           "delta": 0,
           "pct": 0.0,
-          "ratings_delta": 6
+          "ratings_delta": 0
         },
         {
           "name": "Volume Master",
@@ -575,6 +594,15 @@
           "delta": 0,
           "pct": 0.0,
           "ratings_delta": 100
+        },
+        {
+          "name": "Boxel 3D",
+          "id": "mjjgmlmpeaikcaajghilhnioimmaibon",
+          "category": "未知",
+          "users": 400000,
+          "delta": 0,
+          "pct": 0.0,
+          "ratings_delta": 0
         },
         {
           "name": "Monica: All-In-One AI Assist & Smartest AI Agent",
@@ -613,30 +641,12 @@
           "ratings_delta": 100
         },
         {
-          "name": "YouTube Summary with ChatGPT & Claude",
-          "id": "nmmicjeknamkfloonkhhcjmomieiodli",
+          "name": "BetterCampus (prev. BetterCanvas)",
+          "id": "cndibmoanboadcifjkjbdpjgfedanolh",
           "category": "未知",
           "users": 2000000,
           "delta": 0,
           "pct": 0.0,
-          "ratings_delta": 0
-        },
-        {
-          "name": "Full Page Screenshot & PDF - Screen Capture by FireShot",
-          "id": "mcbpblocgmgfnpjjppndjkmgjaogfceg",
-          "category": "未知",
-          "users": 3000000,
-          "delta": 0,
-          "pct": 0.0,
-          "ratings_delta": 100
-        },
-        {
-          "name": "Boxel 3D",
-          "id": "mjjgmlmpeaikcaajghilhnioimmaibon",
-          "category": "未知",
-          "users": 400000,
-          "delta": -100000,
-          "pct": -20.0,
           "ratings_delta": 0
         },
         {
@@ -665,17 +675,26 @@
           "delta": -100000,
           "pct": -50.0,
           "ratings_delta": 1
+        },
+        {
+          "name": "Tab Manager by Workona",
+          "id": "ailcmbgekjpnablpdkmaaccecekgdhlh",
+          "category": "未知",
+          "users": 100000,
+          "delta": -100000,
+          "pct": -50.0,
+          "ratings_delta": 0
         }
       ]
     },
     "30": {
-      "baseline": "2026-11-15",
+      "baseline": "2026-11-16",
       "matched": 0,
       "by_delta": [],
       "by_pct": []
     },
     "90": {
-      "baseline": "2026-09-16",
+      "baseline": "2026-09-17",
       "matched": 0,
       "by_delta": [],
       "by_pct": []
@@ -685,19 +704,15 @@
     "7": {
       "launch": {},
       "discovery": {
-        "未知": 10
+        "未知": 7
       },
       "growth": {
         "未知": -300000
       },
       "matched": {
-        "未知": 36
+        "未知": 37
       },
       "launch_days": [
-        [
-          "2026-12-09",
-          0
-        ],
         [
           "2026-12-10",
           0
@@ -720,15 +735,15 @@
         ],
         [
           "2026-12-15",
+          0
+        ],
+        [
+          "2026-12-16",
           0
         ]
       ],
       "discovery_days": [
         [
-          "2026-12-09",
-          3
-        ],
-        [
           "2026-12-10",
           3
         ],
@@ -751,6 +766,10 @@
         [
           "2026-12-15",
           2
+        ],
+        [
+          "2026-12-16",
+          0
         ]
       ]
     },
@@ -762,10 +781,6 @@
       "growth": {},
       "matched": {},
       "launch_days": [
-        [
-          "2026-11-16",
-          0
-        ],
         [
           "2026-11-17",
           0
@@ -881,6 +896,10 @@
         [
           "2026-12-15",
           0
+        ],
+        [
+          "2026-12-16",
+          0
         ]
       ],
       "discovery_days": [
@@ -919,6 +938,10 @@
         [
           "2026-12-15",
           2
+        ],
+        [
+          "2026-12-16",
+          0
         ]
       ]
     },
@@ -930,10 +953,6 @@
       "growth": {},
       "matched": {},
       "launch_days": [
-        [
-          "2026-09-17",
-          0
-        ],
         [
           "2026-09-18",
           0
@@ -1289,6 +1308,10 @@
         [
           "2026-12-15",
           0
+        ],
+        [
+          "2026-12-16",
+          0
         ]
       ],
       "discovery_days": [
@@ -1327,6 +1350,10 @@
         [
           "2026-12-15",
           2
+        ],
+        [
+          "2026-12-16",
+          0
         ]
       ]
     }
@@ -1371,6 +1398,10 @@
     ],
     [
       "2026-12-15",
+      118938000
+    ],
+    [
+      "2026-12-16",
       118938000
     ]
   ],
@@ -1772,8 +1803,24 @@
       "category": null,
       "published_date": null,
       "published_source": null,
-      "updated": "December 15, 2026",
-      "version": "3.1.1",
+      "updated": "December 16, 2026",
+      "version": "3.1.2",
+      "first_seen": "2026-12-06"
+    },
+    {
+      "id": "paponcgjfojgemddooebbgniglhkajkj",
+      "name": "Ambient light for YouTube™",
+      "url": "https://chromewebstore.google.com/detail/ambient-light-for-youtube/paponcgjfojgemddooebbgniglhkajkj",
+      "users_display": "2M",
+      "users": 2000000,
+      "rating": 4.9,
+      "ratings_display": "735",
+      "ratings_count": 735,
+      "category": null,
+      "published_date": null,
+      "published_source": null,
+      "updated": "November 15, 2025",
+      "version": "2.38.17",
       "first_seen": "2026-12-06"
     },
     {
@@ -1793,36 +1840,20 @@
       "first_seen": "2026-12-08"
     },
     {
-      "id": "paponcgjfojgemddooebbgniglhkajkj",
-      "name": "Ambient light for YouTube™",
-      "url": "https://chromewebstore.google.com/detail/ambient-light-for-youtube/paponcgjfojgemddooebbgniglhkajkj",
-      "users_display": "2M",
-      "users": 2000000,
-      "rating": 4.9,
-      "ratings_display": "735",
-      "ratings_count": 735,
+      "id": "jhegmncopobmnnmcdaobcepcamekoomb",
+      "name": "Helix Fruit Jump Arcade Game",
+      "url": "https://chromewebstore.google.com/detail/helix-fruit-jump-arcade-g/jhegmncopobmnnmcdaobcepcamekoomb",
+      "users_display": "200K",
+      "users": 200000,
+      "rating": 4.2,
+      "ratings_display": "62",
+      "ratings_count": 62,
       "category": null,
       "published_date": null,
       "published_source": null,
-      "updated": "November 15, 2025",
-      "version": "2.38.17",
+      "updated": "November 22, 2026",
+      "version": "4.0",
       "first_seen": "2026-12-06"
-    },
-    {
-      "id": "oppflpnigmhkldmdmmbnopidlhahanji",
-      "name": "Snake",
-      "url": "https://chromewebstore.google.com/detail/snake/oppflpnigmhkldmdmmbnopidlhahanji",
-      "users_display": "400K",
-      "users": 400000,
-      "rating": 4.5,
-      "ratings_display": "134",
-      "ratings_count": 134,
-      "category": null,
-      "published_date": null,
-      "published_source": null,
-      "updated": "August 8, 2026",
-      "version": "2.2.40",
-      "first_seen": "2026-12-10"
     },
     {
       "id": "jghecgabfgfdldnmbfkhmffcabddioke",
@@ -1841,6 +1872,22 @@
       "first_seen": "2026-12-06"
     },
     {
+      "id": "iginnfkhmmfhlkagcmpgofnjhanpmklb",
+      "name": "Boxel Rebound",
+      "url": "https://chromewebstore.google.com/detail/boxel-rebound/iginnfkhmmfhlkagcmpgofnjhanpmklb",
+      "users_display": "1M",
+      "users": 1000000,
+      "rating": 4.5,
+      "ratings_display": "8.6K",
+      "ratings_count": 8600,
+      "category": null,
+      "published_date": null,
+      "published_source": null,
+      "updated": "October 28, 2025",
+      "version": "1.8.0.8",
+      "first_seen": "2026-12-10"
+    },
+    {
       "id": "mjjgmlmpeaikcaajghilhnioimmaibon",
       "name": "Boxel 3D",
       "url": "https://chromewebstore.google.com/detail/boxel-3d/mjjgmlmpeaikcaajghilhnioimmaibon",
@@ -1855,6 +1902,38 @@
       "updated": "October 13, 2026",
       "version": "2.9.4",
       "first_seen": "2026-12-08"
+    },
+    {
+      "id": "oppflpnigmhkldmdmmbnopidlhahanji",
+      "name": "Snake",
+      "url": "https://chromewebstore.google.com/detail/snake/oppflpnigmhkldmdmmbnopidlhahanji",
+      "users_display": "400K",
+      "users": 400000,
+      "rating": 4.5,
+      "ratings_display": "134",
+      "ratings_count": 134,
+      "category": null,
+      "published_date": null,
+      "published_source": null,
+      "updated": "August 8, 2026",
+      "version": "2.2.40",
+      "first_seen": "2026-12-10"
+    },
+    {
+      "id": "iknoeobkamkodhjpieieelgaechlkeaj",
+      "name": "AIPRM for Claude",
+      "url": "https://chromewebstore.google.com/detail/aiprm-for-claude/iknoeobkamkodhjpieieelgaechlkeaj",
+      "users_display": "30K",
+      "users": 30000,
+      "rating": 3.5,
+      "ratings_display": "17",
+      "ratings_count": 17,
+      "category": null,
+      "published_date": null,
+      "published_source": null,
+      "updated": "December 11, 2026",
+      "version": "1.4.12.3",
+      "first_seen": "2026-12-15"
     },
     {
       "id": "ofpnmcalabcbjgholdjcjblkibolbppb",
@@ -1905,38 +1984,6 @@
       "first_seen": "2026-12-06"
     },
     {
-      "id": "ifjleokejkklabhcfhppncfdbkmakhdp",
-      "name": "RoAvatar - Roblox Avatar Editor Improved",
-      "url": "https://chromewebstore.google.com/detail/roavatar-roblox-avatar-ed/ifjleokejkklabhcfhppncfdbkmakhdp",
-      "users_display": "20K",
-      "users": 20000,
-      "rating": 4.5,
-      "ratings_display": "40",
-      "ratings_count": 40,
-      "category": null,
-      "published_date": null,
-      "published_source": null,
-      "updated": "December 8, 2026",
-      "version": "1.7.9",
-      "first_seen": "2026-12-09"
-    },
-    {
-      "id": "iknoeobkamkodhjpieieelgaechlkeaj",
-      "name": "AIPRM for Claude",
-      "url": "https://chromewebstore.google.com/detail/aiprm-for-claude/iknoeobkamkodhjpieieelgaechlkeaj",
-      "users_display": "30K",
-      "users": 30000,
-      "rating": 3.5,
-      "ratings_display": "17",
-      "ratings_count": 17,
-      "category": null,
-      "published_date": null,
-      "published_source": null,
-      "updated": "December 11, 2026",
-      "version": "1.4.12.3",
-      "first_seen": "2026-12-15"
-    },
-    {
       "id": "fdpohaocaechififmbbbbbknoalclacl",
       "name": "GoFullPage - Full Page Screen Capture",
       "url": "https://chromewebstore.google.com/detail/gofullpage-full-page-scre/fdpohaocaechififmbbbbbknoalclacl",
@@ -1953,6 +2000,38 @@
       "first_seen": "2026-12-08"
     },
     {
+      "id": "cndibmoanboadcifjkjbdpjgfedanolh",
+      "name": "BetterCampus (prev. BetterCanvas)",
+      "url": "https://chromewebstore.google.com/detail/bettercampus-prev-betterc/cndibmoanboadcifjkjbdpjgfedanolh",
+      "users_display": "2M",
+      "users": 2000000,
+      "rating": 4.4,
+      "ratings_display": "4.7K",
+      "ratings_count": 4700,
+      "category": null,
+      "published_date": null,
+      "published_source": null,
+      "updated": "December 10, 2026",
+      "version": "10.1.1",
+      "first_seen": "2026-12-06"
+    },
+    {
+      "id": "ailcmbgekjpnablpdkmaaccecekgdhlh",
+      "name": "Tab Manager by Workona",
+      "url": "https://chromewebstore.google.com/detail/tab-manager-by-workona/ailcmbgekjpnablpdkmaaccecekgdhlh",
+      "users_display": "100K",
+      "users": 100000,
+      "rating": 4.2,
+      "ratings_display": "3.8K",
+      "ratings_count": 3800,
+      "category": null,
+      "published_date": null,
+      "published_source": null,
+      "updated": "October 9, 2026",
+      "version": "3.1.35",
+      "first_seen": "2026-12-09"
+    },
+    {
       "id": "leinefcadopiegfdgjddoilofknckkgh",
       "name": "Claude Project Downloader: Export Claude Projects, Files & Chats to ZIP/PDF",
       "url": "https://chromewebstore.google.com/detail/claude-project-downloader/leinefcadopiegfdgjddoilofknckkgh",
@@ -1964,57 +2043,9 @@
       "category": null,
       "published_date": null,
       "published_source": null,
-      "updated": "December 13, 2026",
-      "version": "1.29.0",
+      "updated": "December 16, 2026",
+      "version": "1.29.1",
       "first_seen": "2026-12-08"
-    },
-    {
-      "id": "nmmicjeknamkfloonkhhcjmomieiodli",
-      "name": "YouTube Summary with ChatGPT & Claude",
-      "url": "https://chromewebstore.google.com/detail/youtube-summary-with-chat/nmmicjeknamkfloonkhhcjmomieiodli",
-      "users_display": "2M",
-      "users": 2000000,
-      "rating": 4.3,
-      "ratings_display": "4.2K",
-      "ratings_count": 4200,
-      "category": null,
-      "published_date": null,
-      "published_source": null,
-      "updated": "November 19, 2026",
-      "version": "2.4.2",
-      "first_seen": "2026-12-08"
-    },
-    {
-      "id": "mcbpblocgmgfnpjjppndjkmgjaogfceg",
-      "name": "Full Page Screenshot & PDF - Screen Capture by FireShot",
-      "url": "https://chromewebstore.google.com/detail/full-page-screenshot-pdf/mcbpblocgmgfnpjjppndjkmgjaogfceg",
-      "users_display": "3M",
-      "users": 3000000,
-      "rating": 4.9,
-      "ratings_display": "53.4K",
-      "ratings_count": 53400,
-      "category": null,
-      "published_date": null,
-      "published_source": null,
-      "updated": "November 25, 2026",
-      "version": "2.1.4.26",
-      "first_seen": "2026-12-08"
-    },
-    {
-      "id": "dopdchianoijndklgjkckfcpdoaabcab",
-      "name": "Picture-In-Picture For Chrome",
-      "url": "https://chromewebstore.google.com/detail/picture-in-picture-for-ch/dopdchianoijndklgjkckfcpdoaabcab",
-      "users_display": "30K",
-      "users": 30000,
-      "rating": 4.5,
-      "ratings_display": "39",
-      "ratings_count": 39,
-      "category": null,
-      "published_date": null,
-      "published_source": null,
-      "updated": "June 26, 2026",
-      "version": "1.2",
-      "first_seen": "2026-12-15"
     }
   ],
   "verified_launch_count": 0,
