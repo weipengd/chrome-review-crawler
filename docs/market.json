@@ -10,12 +10,13 @@
     "2026-12-13",
     "2026-12-14",
     "2026-12-15",
-    "2026-12-16"
+    "2026-12-16",
+    "2026-12-17"
   ],
   "growth": {
     "7": {
-      "baseline": "2026-12-09",
-      "matched": 37,
+      "baseline": "2026-12-10",
+      "matched": 38,
       "by_delta": [
         {
           "name": "Claude Project Downloader: Export Claude Projects, Files & Chats to ZIP/PDF",
@@ -24,7 +25,7 @@
           "users": 10000,
           "delta": 1000,
           "pct": 11.11,
-          "ratings_delta": 4
+          "ratings_delta": 5
         },
         {
           "name": "Sider: AI Sidebar with Chat & Browser Agent - ChatGPT, Claude, Gemini",
@@ -60,7 +61,7 @@
           "users": 6000000,
           "delta": 0,
           "pct": 0.0,
-          "ratings_delta": 0
+          "ratings_delta": 100
         },
         {
           "name": "DeepL: translate and write with AI",
@@ -76,6 +77,15 @@
           "id": "mhnlakgilnojmhinhkckjpncpbhabphi",
           "category": "未知",
           "users": 700000,
+          "delta": 0,
+          "pct": 0.0,
+          "ratings_delta": 0
+        },
+        {
+          "name": "HARPA AI: Web Automation with ChatGPT, Claude, Gemini, Grok",
+          "id": "eanggfilgoajaocelnaflolkadkeghjp",
+          "category": "未知",
+          "users": 300000,
           "delta": 0,
           "pct": 0.0,
           "ratings_delta": 0
@@ -150,7 +160,7 @@
           "users": 800000,
           "delta": 0,
           "pct": 0.0,
-          "ratings_delta": 2
+          "ratings_delta": 3
         },
         {
           "name": "Click and Clean",
@@ -171,19 +181,19 @@
           "ratings_delta": 0
         },
         {
-          "name": "Faircado - Second hand shopping",
-          "id": "gngckpdhcngilcedefiiiapkhocojghm",
+          "name": "Beni - Find it Secondhand",
+          "id": "efdgbhncnligcbloejoaemnfhjihkccj",
           "category": "未知",
-          "users": 7000,
+          "users": 10000,
           "delta": 0,
           "pct": 0.0,
           "ratings_delta": 0
         },
         {
-          "name": "Beni - Find it Secondhand",
-          "id": "efdgbhncnligcbloejoaemnfhjihkccj",
+          "name": "Pebble - Digital Carbon Emissions Calculator",
+          "id": "oeamjgnkoelgkegbphiminanlbegaaga",
           "category": "未知",
-          "users": 10000,
+          "users": 1000,
           "delta": 0,
           "pct": 0.0,
           "ratings_delta": 0
@@ -222,7 +232,7 @@
           "users": 500000,
           "delta": 0,
           "pct": 0.0,
-          "ratings_delta": 2
+          "ratings_delta": 3
         },
         {
           "name": "Ambient light for YouTube™",
@@ -231,22 +241,22 @@
           "users": 2000000,
           "delta": 0,
           "pct": 0.0,
-          "ratings_delta": 5
-        },
-        {
-          "name": "Dark Reader",
-          "id": "eimadpbcbfnmbkopoojfekhnkhdbieeh",
-          "category": "未知",
-          "users": 7000000,
-          "delta": 0,
-          "pct": 0.0,
-          "ratings_delta": 0
+          "ratings_delta": 4
         },
         {
           "name": "Helix Fruit Jump Arcade Game",
           "id": "jhegmncopobmnnmcdaobcepcamekoomb",
           "category": "未知",
           "users": 200000,
+          "delta": 0,
+          "pct": 0.0,
+          "ratings_delta": 0
+        },
+        {
+          "name": "Dark Reader",
+          "id": "eimadpbcbfnmbkopoojfekhnkhdbieeh",
+          "category": "未知",
+          "users": 7000000,
           "delta": 0,
           "pct": 0.0,
           "ratings_delta": 0
@@ -259,6 +269,15 @@
           "delta": 0,
           "pct": 0.0,
           "ratings_delta": 100
+        },
+        {
+          "name": "Boxel Rebound",
+          "id": "iginnfkhmmfhlkagcmpgofnjhanpmklb",
+          "category": "未知",
+          "users": 1000000,
+          "delta": 0,
+          "pct": 0.0,
+          "ratings_delta": 0
         },
         {
           "name": "Boxel 3D",
@@ -306,6 +325,15 @@
           "ratings_delta": 100
         },
         {
+          "name": "Snake",
+          "id": "oppflpnigmhkldmdmmbnopidlhahanji",
+          "category": "未知",
+          "users": 400000,
+          "delta": 0,
+          "pct": 0.0,
+          "ratings_delta": -2
+        },
+        {
           "name": "BetterCampus (prev. BetterCanvas)",
           "id": "cndibmoanboadcifjkjbdpjgfedanolh",
           "category": "未知",
@@ -315,21 +343,12 @@
           "ratings_delta": 0
         },
         {
-          "name": "Pebble - Digital Carbon Emissions Calculator",
-          "id": "oeamjgnkoelgkegbphiminanlbegaaga",
+          "name": "Faircado - Second hand shopping",
+          "id": "gngckpdhcngilcedefiiiapkhocojghm",
           "category": "未知",
-          "users": 1000,
+          "users": 6000,
           "delta": -1000,
-          "pct": -50.0,
-          "ratings_delta": 0
-        },
-        {
-          "name": "HARPA AI: Web Automation with ChatGPT, Claude, Gemini, Grok",
-          "id": "eanggfilgoajaocelnaflolkadkeghjp",
-          "category": "未知",
-          "users": 300000,
-          "delta": -100000,
-          "pct": -25.0,
+          "pct": -14.29,
           "ratings_delta": 0
         },
         {
@@ -340,15 +359,6 @@
           "delta": -100000,
           "pct": -50.0,
           "ratings_delta": 1
-        },
-        {
-          "name": "Tab Manager by Workona",
-          "id": "ailcmbgekjpnablpdkmaaccecekgdhlh",
-          "category": "未知",
-          "users": 100000,
-          "delta": -100000,
-          "pct": -50.0,
-          "ratings_delta": 0
         }
       ],
       "by_pct": [
@@ -359,7 +369,7 @@
           "users": 10000,
           "delta": 1000,
           "pct": 11.11,
-          "ratings_delta": 4
+          "ratings_delta": 5
         },
         {
           "name": "Sider: AI Sidebar with Chat & Browser Agent - ChatGPT, Claude, Gemini",
@@ -395,7 +405,7 @@
           "users": 6000000,
           "delta": 0,
           "pct": 0.0,
-          "ratings_delta": 0
+          "ratings_delta": 100
         },
         {
           "name": "DeepL: translate and write with AI",
@@ -411,6 +421,15 @@
           "id": "mhnlakgilnojmhinhkckjpncpbhabphi",
           "category": "未知",
           "users": 700000,
+          "delta": 0,
+          "pct": 0.0,
+          "ratings_delta": 0
+        },
+        {
+          "name": "HARPA AI: Web Automation with ChatGPT, Claude, Gemini, Grok",
+          "id": "eanggfilgoajaocelnaflolkadkeghjp",
+          "category": "未知",
+          "users": 300000,
           "delta": 0,
           "pct": 0.0,
           "ratings_delta": 0
@@ -485,7 +504,7 @@
           "users": 800000,
           "delta": 0,
           "pct": 0.0,
-          "ratings_delta": 2
+          "ratings_delta": 3
         },
         {
           "name": "Click and Clean",
@@ -506,19 +525,19 @@
           "ratings_delta": 0
         },
         {
-          "name": "Faircado - Second hand shopping",
-          "id": "gngckpdhcngilcedefiiiapkhocojghm",
+          "name": "Beni - Find it Secondhand",
+          "id": "efdgbhncnligcbloejoaemnfhjihkccj",
           "category": "未知",
-          "users": 7000,
+          "users": 10000,
           "delta": 0,
           "pct": 0.0,
           "ratings_delta": 0
         },
         {
-          "name": "Beni - Find it Secondhand",
-          "id": "efdgbhncnligcbloejoaemnfhjihkccj",
+          "name": "Pebble - Digital Carbon Emissions Calculator",
+          "id": "oeamjgnkoelgkegbphiminanlbegaaga",
           "category": "未知",
-          "users": 10000,
+          "users": 1000,
           "delta": 0,
           "pct": 0.0,
           "ratings_delta": 0
@@ -557,7 +576,7 @@
           "users": 500000,
           "delta": 0,
           "pct": 0.0,
-          "ratings_delta": 2
+          "ratings_delta": 3
         },
         {
           "name": "Ambient light for YouTube™",
@@ -566,22 +585,22 @@
           "users": 2000000,
           "delta": 0,
           "pct": 0.0,
-          "ratings_delta": 5
-        },
-        {
-          "name": "Dark Reader",
-          "id": "eimadpbcbfnmbkopoojfekhnkhdbieeh",
-          "category": "未知",
-          "users": 7000000,
-          "delta": 0,
-          "pct": 0.0,
-          "ratings_delta": 0
+          "ratings_delta": 4
         },
         {
           "name": "Helix Fruit Jump Arcade Game",
           "id": "jhegmncopobmnnmcdaobcepcamekoomb",
           "category": "未知",
           "users": 200000,
+          "delta": 0,
+          "pct": 0.0,
+          "ratings_delta": 0
+        },
+        {
+          "name": "Dark Reader",
+          "id": "eimadpbcbfnmbkopoojfekhnkhdbieeh",
+          "category": "未知",
+          "users": 7000000,
           "delta": 0,
           "pct": 0.0,
           "ratings_delta": 0
@@ -594,6 +613,15 @@
           "delta": 0,
           "pct": 0.0,
           "ratings_delta": 100
+        },
+        {
+          "name": "Boxel Rebound",
+          "id": "iginnfkhmmfhlkagcmpgofnjhanpmklb",
+          "category": "未知",
+          "users": 1000000,
+          "delta": 0,
+          "pct": 0.0,
+          "ratings_delta": 0
         },
         {
           "name": "Boxel 3D",
@@ -641,6 +669,15 @@
           "ratings_delta": 100
         },
         {
+          "name": "Snake",
+          "id": "oppflpnigmhkldmdmmbnopidlhahanji",
+          "category": "未知",
+          "users": 400000,
+          "delta": 0,
+          "pct": 0.0,
+          "ratings_delta": -2
+        },
+        {
           "name": "BetterCampus (prev. BetterCanvas)",
           "id": "cndibmoanboadcifjkjbdpjgfedanolh",
           "category": "未知",
@@ -650,21 +687,12 @@
           "ratings_delta": 0
         },
         {
-          "name": "HARPA AI: Web Automation with ChatGPT, Claude, Gemini, Grok",
-          "id": "eanggfilgoajaocelnaflolkadkeghjp",
+          "name": "Faircado - Second hand shopping",
+          "id": "gngckpdhcngilcedefiiiapkhocojghm",
           "category": "未知",
-          "users": 300000,
-          "delta": -100000,
-          "pct": -25.0,
-          "ratings_delta": 0
-        },
-        {
-          "name": "Pebble - Digital Carbon Emissions Calculator",
-          "id": "oeamjgnkoelgkegbphiminanlbegaaga",
-          "category": "未知",
-          "users": 1000,
+          "users": 6000,
           "delta": -1000,
-          "pct": -50.0,
+          "pct": -14.29,
           "ratings_delta": 0
         },
         {
@@ -675,26 +703,17 @@
           "delta": -100000,
           "pct": -50.0,
           "ratings_delta": 1
-        },
-        {
-          "name": "Tab Manager by Workona",
-          "id": "ailcmbgekjpnablpdkmaaccecekgdhlh",
-          "category": "未知",
-          "users": 100000,
-          "delta": -100000,
-          "pct": -50.0,
-          "ratings_delta": 0
         }
       ]
     },
     "30": {
-      "baseline": "2026-11-16",
+      "baseline": "2026-11-17",
       "matched": 0,
       "by_delta": [],
       "by_pct": []
     },
     "90": {
-      "baseline": "2026-09-17",
+      "baseline": "2026-09-18",
       "matched": 0,
       "by_delta": [],
       "by_pct": []
@@ -704,19 +723,15 @@
     "7": {
       "launch": {},
       "discovery": {
-        "未知": 7
+        "未知": 5
       },
       "growth": {
-        "未知": -300000
+        "未知": -100000
       },
       "matched": {
-        "未知": 37
+        "未知": 38
       },
       "launch_days": [
-        [
-          "2026-12-10",
-          0
-        ],
         [
           "2026-12-11",
           0
@@ -739,15 +754,15 @@
         ],
         [
           "2026-12-16",
+          0
+        ],
+        [
+          "2026-12-17",
           0
         ]
       ],
       "discovery_days": [
         [
-          "2026-12-10",
-          3
-        ],
-        [
           "2026-12-11",
           0
         ],
@@ -770,21 +785,21 @@
         [
           "2026-12-16",
           0
+        ],
+        [
+          "2026-12-17",
+          1
         ]
       ]
     },
     "30": {
       "launch": {},
       "discovery": {
-        "未知": 20
+        "未知": 21
       },
       "growth": {},
       "matched": {},
       "launch_days": [
-        [
-          "2026-11-17",
-          0
-        ],
         [
           "2026-11-18",
           0
@@ -900,6 +915,10 @@
         [
           "2026-12-16",
           0
+        ],
+        [
+          "2026-12-17",
+          0
         ]
       ],
       "discovery_days": [
@@ -942,21 +961,21 @@
         [
           "2026-12-16",
           0
+        ],
+        [
+          "2026-12-17",
+          1
         ]
       ]
     },
     "90": {
       "launch": {},
       "discovery": {
-        "未知": 20
+        "未知": 21
       },
       "growth": {},
       "matched": {},
       "launch_days": [
-        [
-          "2026-09-18",
-          0
-        ],
         [
           "2026-09-19",
           0
@@ -1312,6 +1331,10 @@
         [
           "2026-12-16",
           0
+        ],
+        [
+          "2026-12-17",
+          0
         ]
       ],
       "discovery_days": [
@@ -1354,6 +1377,10 @@
         [
           "2026-12-16",
           0
+        ],
+        [
+          "2026-12-17",
+          1
         ]
       ]
     }
@@ -1403,6 +1430,10 @@
     [
       "2026-12-16",
       118938000
+    ],
+    [
+      "2026-12-17",
+      118937000
     ]
   ],
   "cohort": 28,
@@ -1419,7 +1450,7 @@
       "category": null,
       "published_date": null,
       "published_source": null,
-      "updated": "December 9, 2026",
+      "updated": "December 17, 2026",
       "version": "5.35.11",
       "first_seen": "2026-12-06"
     },
@@ -1462,8 +1493,8 @@
       "users_display": "6M",
       "users": 6000000,
       "rating": 4.7,
-      "ratings_display": "6.2K",
-      "ratings_count": 6200,
+      "ratings_display": "6.3K",
+      "ratings_count": 6300,
       "category": null,
       "published_date": null,
       "published_source": null,
@@ -1515,8 +1546,8 @@
       "category": null,
       "published_date": null,
       "published_source": null,
-      "updated": "December 14, 2026",
-      "version": "19.9.1",
+      "updated": "December 17, 2026",
+      "version": "19.10.0",
       "first_seen": "2026-12-06"
     },
     {
@@ -1579,8 +1610,8 @@
       "category": null,
       "published_date": null,
       "published_source": null,
-      "updated": "December 13, 2026",
-      "version": "2026.12.13",
+      "updated": "December 16, 2026",
+      "version": "2026.12.16",
       "first_seen": "2026-12-06"
     },
     {
@@ -1638,8 +1669,8 @@
       "users_display": "800K",
       "users": 800000,
       "rating": 4.0,
-      "ratings_display": "313",
-      "ratings_count": 313,
+      "ratings_display": "314",
+      "ratings_count": 314,
       "category": null,
       "published_date": null,
       "published_source": null,
@@ -1683,8 +1714,8 @@
       "id": "gngckpdhcngilcedefiiiapkhocojghm",
       "name": "Faircado - Second hand shopping",
       "url": "https://chromewebstore.google.com/detail/faircado-second-hand-shop/gngckpdhcngilcedefiiiapkhocojghm",
-      "users_display": "7K",
-      "users": 7000,
+      "users_display": "6K",
+      "users": 6000,
       "rating": 4.7,
       "ratings_display": "60",
       "ratings_count": 60,
@@ -1739,8 +1770,8 @@
       "category": null,
       "published_date": null,
       "published_source": null,
-      "updated": "October 8, 2026",
-      "version": "7.8.0",
+      "updated": "December 17, 2026",
+      "version": "7.9.0",
       "first_seen": "2026-12-06"
     },
     {
@@ -1782,8 +1813,8 @@
       "users_display": "500K",
       "users": 500000,
       "rating": 4.4,
-      "ratings_display": "334",
-      "ratings_count": 334,
+      "ratings_display": "335",
+      "ratings_count": 335,
       "category": null,
       "published_date": null,
       "published_source": null,
@@ -1803,8 +1834,8 @@
       "category": null,
       "published_date": null,
       "published_source": null,
-      "updated": "December 16, 2026",
-      "version": "3.1.2",
+      "updated": "December 17, 2026",
+      "version": "3.1.3",
       "first_seen": "2026-12-06"
     },
     {
@@ -1824,22 +1855,6 @@
       "first_seen": "2026-12-06"
     },
     {
-      "id": "eimadpbcbfnmbkopoojfekhnkhdbieeh",
-      "name": "Dark Reader",
-      "url": "https://chromewebstore.google.com/detail/dark-reader/eimadpbcbfnmbkopoojfekhnkhdbieeh",
-      "users_display": "7M",
-      "users": 7000000,
-      "rating": 4.3,
-      "ratings_display": "13.3K",
-      "ratings_count": 13300,
-      "category": null,
-      "published_date": null,
-      "published_source": null,
-      "updated": "November 6, 2026",
-      "version": "4.9.135",
-      "first_seen": "2026-12-08"
-    },
-    {
       "id": "jhegmncopobmnnmcdaobcepcamekoomb",
       "name": "Helix Fruit Jump Arcade Game",
       "url": "https://chromewebstore.google.com/detail/helix-fruit-jump-arcade-g/jhegmncopobmnnmcdaobcepcamekoomb",
@@ -1854,6 +1869,22 @@
       "updated": "November 22, 2026",
       "version": "4.0",
       "first_seen": "2026-12-06"
+    },
+    {
+      "id": "eimadpbcbfnmbkopoojfekhnkhdbieeh",
+      "name": "Dark Reader",
+      "url": "https://chromewebstore.google.com/detail/dark-reader/eimadpbcbfnmbkopoojfekhnkhdbieeh",
+      "users_display": "7M",
+      "users": 7000000,
+      "rating": 4.3,
+      "ratings_display": "13.3K",
+      "ratings_count": 13300,
+      "category": null,
+      "published_date": null,
+      "published_source": null,
+      "updated": "November 6, 2026",
+      "version": "4.9.135",
+      "first_seen": "2026-12-08"
     },
     {
       "id": "jghecgabfgfdldnmbfkhmffcabddioke",
@@ -1888,38 +1919,6 @@
       "first_seen": "2026-12-10"
     },
     {
-      "id": "mjjgmlmpeaikcaajghilhnioimmaibon",
-      "name": "Boxel 3D",
-      "url": "https://chromewebstore.google.com/detail/boxel-3d/mjjgmlmpeaikcaajghilhnioimmaibon",
-      "users_display": "400K",
-      "users": 400000,
-      "rating": 4.3,
-      "ratings_display": "1.9K",
-      "ratings_count": 1900,
-      "category": null,
-      "published_date": null,
-      "published_source": null,
-      "updated": "October 13, 2026",
-      "version": "2.9.4",
-      "first_seen": "2026-12-08"
-    },
-    {
-      "id": "oppflpnigmhkldmdmmbnopidlhahanji",
-      "name": "Snake",
-      "url": "https://chromewebstore.google.com/detail/snake/oppflpnigmhkldmdmmbnopidlhahanji",
-      "users_display": "400K",
-      "users": 400000,
-      "rating": 4.5,
-      "ratings_display": "134",
-      "ratings_count": 134,
-      "category": null,
-      "published_date": null,
-      "published_source": null,
-      "updated": "August 8, 2026",
-      "version": "2.2.40",
-      "first_seen": "2026-12-10"
-    },
-    {
       "id": "iknoeobkamkodhjpieieelgaechlkeaj",
       "name": "AIPRM for Claude",
       "url": "https://chromewebstore.google.com/detail/aiprm-for-claude/iknoeobkamkodhjpieieelgaechlkeaj",
@@ -1934,6 +1933,22 @@
       "updated": "December 11, 2026",
       "version": "1.4.12.3",
       "first_seen": "2026-12-15"
+    },
+    {
+      "id": "mjjgmlmpeaikcaajghilhnioimmaibon",
+      "name": "Boxel 3D",
+      "url": "https://chromewebstore.google.com/detail/boxel-3d/mjjgmlmpeaikcaajghilhnioimmaibon",
+      "users_display": "400K",
+      "users": 400000,
+      "rating": 4.3,
+      "ratings_display": "1.9K",
+      "ratings_count": 1900,
+      "category": null,
+      "published_date": null,
+      "published_source": null,
+      "updated": "October 13, 2026",
+      "version": "2.9.4",
+      "first_seen": "2026-12-08"
     },
     {
       "id": "ofpnmcalabcbjgholdjcjblkibolbppb",
@@ -1984,20 +1999,52 @@
       "first_seen": "2026-12-06"
     },
     {
+      "id": "mndghaafpgiinfecbbbcppppiblmjepk",
+      "name": "Free Game Claimer: Epic, Steam, GOG, Prime",
+      "url": "https://chromewebstore.google.com/detail/free-game-claimer-epic-st/mndghaafpgiinfecbbbcppppiblmjepk",
+      "users_display": "40K",
+      "users": 40000,
+      "rating": 5.0,
+      "ratings_display": "1.5K",
+      "ratings_count": 1500,
+      "category": null,
+      "published_date": null,
+      "published_source": null,
+      "updated": "December 17, 2026",
+      "version": "4.3.1",
+      "first_seen": "2026-12-17"
+    },
+    {
       "id": "fdpohaocaechififmbbbbbknoalclacl",
       "name": "GoFullPage - Full Page Screen Capture",
       "url": "https://chromewebstore.google.com/detail/gofullpage-full-page-scre/fdpohaocaechififmbbbbbknoalclacl",
       "users_display": "11M",
       "users": 11000000,
       "rating": 4.9,
-      "ratings_display": "85.3K",
-      "ratings_count": 85300,
+      "ratings_display": "85.4K",
+      "ratings_count": 85400,
       "category": null,
       "published_date": null,
       "published_source": null,
       "updated": "December 11, 2026",
       "version": "8.13",
       "first_seen": "2026-12-08"
+    },
+    {
+      "id": "oppflpnigmhkldmdmmbnopidlhahanji",
+      "name": "Snake",
+      "url": "https://chromewebstore.google.com/detail/snake/oppflpnigmhkldmdmmbnopidlhahanji",
+      "users_display": "400K",
+      "users": 400000,
+      "rating": 4.5,
+      "ratings_display": "134",
+      "ratings_count": 134,
+      "category": null,
+      "published_date": null,
+      "published_source": null,
+      "updated": "August 8, 2026",
+      "version": "2.2.40",
+      "first_seen": "2026-12-10"
     },
     {
       "id": "cndibmoanboadcifjkjbdpjgfedanolh",
@@ -2016,30 +2063,14 @@
       "first_seen": "2026-12-06"
     },
     {
-      "id": "ailcmbgekjpnablpdkmaaccecekgdhlh",
-      "name": "Tab Manager by Workona",
-      "url": "https://chromewebstore.google.com/detail/tab-manager-by-workona/ailcmbgekjpnablpdkmaaccecekgdhlh",
-      "users_display": "100K",
-      "users": 100000,
-      "rating": 4.2,
-      "ratings_display": "3.8K",
-      "ratings_count": 3800,
-      "category": null,
-      "published_date": null,
-      "published_source": null,
-      "updated": "October 9, 2026",
-      "version": "3.1.35",
-      "first_seen": "2026-12-09"
-    },
-    {
       "id": "leinefcadopiegfdgjddoilofknckkgh",
       "name": "Claude Project Downloader: Export Claude Projects, Files & Chats to ZIP/PDF",
       "url": "https://chromewebstore.google.com/detail/claude-project-downloader/leinefcadopiegfdgjddoilofknckkgh",
       "users_display": "10K",
       "users": 10000,
       "rating": 4.9,
-      "ratings_display": "43",
-      "ratings_count": 43,
+      "ratings_display": "45",
+      "ratings_count": 45,
       "category": null,
       "published_date": null,
       "published_source": null,
@@ -2049,5 +2080,5 @@
     }
   ],
   "verified_launch_count": 0,
-  "catalog_count": 60
+  "catalog_count": 61
 }
