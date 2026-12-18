@@ -11,12 +11,13 @@
     "2026-12-14",
     "2026-12-15",
     "2026-12-16",
-    "2026-12-17"
+    "2026-12-17",
+    "2026-12-18"
   ],
   "growth": {
     "7": {
-      "baseline": "2026-12-10",
-      "matched": 38,
+      "baseline": "2026-12-11",
+      "matched": 37,
       "by_delta": [
         {
           "name": "Claude Project Downloader: Export Claude Projects, Files & Chats to ZIP/PDF",
@@ -25,7 +26,7 @@
           "users": 10000,
           "delta": 1000,
           "pct": 11.11,
-          "ratings_delta": 5
+          "ratings_delta": 6
         },
         {
           "name": "Sider: AI Sidebar with Chat & Browser Agent - ChatGPT, Claude, Gemini",
@@ -160,7 +161,7 @@
           "users": 800000,
           "delta": 0,
           "pct": 0.0,
-          "ratings_delta": 3
+          "ratings_delta": 2
         },
         {
           "name": "Click and Clean",
@@ -235,13 +236,13 @@
           "ratings_delta": 3
         },
         {
-          "name": "Ambient light for YouTube™",
-          "id": "paponcgjfojgemddooebbgniglhkajkj",
+          "name": "Offline Games - No Wifi Games",
+          "id": "cflakkfdifccmpjmakkjpignhgiebpkd",
           "category": "未知",
-          "users": 2000000,
+          "users": 100000,
           "delta": 0,
           "pct": 0.0,
-          "ratings_delta": 4
+          "ratings_delta": 1
         },
         {
           "name": "Helix Fruit Jump Arcade Game",
@@ -251,6 +252,15 @@
           "delta": 0,
           "pct": 0.0,
           "ratings_delta": 0
+        },
+        {
+          "name": "Ambient light for YouTube™",
+          "id": "paponcgjfojgemddooebbgniglhkajkj",
+          "category": "未知",
+          "users": 2000000,
+          "delta": 0,
+          "pct": 0.0,
+          "ratings_delta": 3
         },
         {
           "name": "Dark Reader",
@@ -325,15 +335,6 @@
           "ratings_delta": 100
         },
         {
-          "name": "Snake",
-          "id": "oppflpnigmhkldmdmmbnopidlhahanji",
-          "category": "未知",
-          "users": 400000,
-          "delta": 0,
-          "pct": 0.0,
-          "ratings_delta": -2
-        },
-        {
           "name": "BetterCampus (prev. BetterCanvas)",
           "id": "cndibmoanboadcifjkjbdpjgfedanolh",
           "category": "未知",
@@ -350,15 +351,6 @@
           "delta": -1000,
           "pct": -14.29,
           "ratings_delta": 0
-        },
-        {
-          "name": "Offline Games - No Wifi Games",
-          "id": "cflakkfdifccmpjmakkjpignhgiebpkd",
-          "category": "未知",
-          "users": 100000,
-          "delta": -100000,
-          "pct": -50.0,
-          "ratings_delta": 1
         }
       ],
       "by_pct": [
@@ -369,7 +361,7 @@
           "users": 10000,
           "delta": 1000,
           "pct": 11.11,
-          "ratings_delta": 5
+          "ratings_delta": 6
         },
         {
           "name": "Sider: AI Sidebar with Chat & Browser Agent - ChatGPT, Claude, Gemini",
@@ -504,7 +496,7 @@
           "users": 800000,
           "delta": 0,
           "pct": 0.0,
-          "ratings_delta": 3
+          "ratings_delta": 2
         },
         {
           "name": "Click and Clean",
@@ -579,13 +571,13 @@
           "ratings_delta": 3
         },
         {
-          "name": "Ambient light for YouTube™",
-          "id": "paponcgjfojgemddooebbgniglhkajkj",
+          "name": "Offline Games - No Wifi Games",
+          "id": "cflakkfdifccmpjmakkjpignhgiebpkd",
           "category": "未知",
-          "users": 2000000,
+          "users": 100000,
           "delta": 0,
           "pct": 0.0,
-          "ratings_delta": 4
+          "ratings_delta": 1
         },
         {
           "name": "Helix Fruit Jump Arcade Game",
@@ -595,6 +587,15 @@
           "delta": 0,
           "pct": 0.0,
           "ratings_delta": 0
+        },
+        {
+          "name": "Ambient light for YouTube™",
+          "id": "paponcgjfojgemddooebbgniglhkajkj",
+          "category": "未知",
+          "users": 2000000,
+          "delta": 0,
+          "pct": 0.0,
+          "ratings_delta": 3
         },
         {
           "name": "Dark Reader",
@@ -669,15 +670,6 @@
           "ratings_delta": 100
         },
         {
-          "name": "Snake",
-          "id": "oppflpnigmhkldmdmmbnopidlhahanji",
-          "category": "未知",
-          "users": 400000,
-          "delta": 0,
-          "pct": 0.0,
-          "ratings_delta": -2
-        },
-        {
           "name": "BetterCampus (prev. BetterCanvas)",
           "id": "cndibmoanboadcifjkjbdpjgfedanolh",
           "category": "未知",
@@ -694,26 +686,17 @@
           "delta": -1000,
           "pct": -14.29,
           "ratings_delta": 0
-        },
-        {
-          "name": "Offline Games - No Wifi Games",
-          "id": "cflakkfdifccmpjmakkjpignhgiebpkd",
-          "category": "未知",
-          "users": 100000,
-          "delta": -100000,
-          "pct": -50.0,
-          "ratings_delta": 1
         }
       ]
     },
     "30": {
-      "baseline": "2026-11-17",
+      "baseline": "2026-11-18",
       "matched": 0,
       "by_delta": [],
       "by_pct": []
     },
     "90": {
-      "baseline": "2026-09-18",
+      "baseline": "2026-09-19",
       "matched": 0,
       "by_delta": [],
       "by_pct": []
@@ -726,16 +709,12 @@
         "未知": 5
       },
       "growth": {
-        "未知": -100000
+        "未知": 0
       },
       "matched": {
-        "未知": 38
+        "未知": 37
       },
       "launch_days": [
-        [
-          "2026-12-11",
-          0
-        ],
         [
           "2026-12-12",
           0
@@ -759,13 +738,13 @@
         [
           "2026-12-17",
           0
+        ],
+        [
+          "2026-12-18",
+          0
         ]
       ],
       "discovery_days": [
-        [
-          "2026-12-11",
-          0
-        ],
         [
           "2026-12-12",
           0
@@ -789,6 +768,10 @@
         [
           "2026-12-17",
           1
+        ],
+        [
+          "2026-12-18",
+          0
         ]
       ]
     },
@@ -800,10 +783,6 @@
       "growth": {},
       "matched": {},
       "launch_days": [
-        [
-          "2026-11-18",
-          0
-        ],
         [
           "2026-11-19",
           0
@@ -919,6 +898,10 @@
         [
           "2026-12-17",
           0
+        ],
+        [
+          "2026-12-18",
+          0
         ]
       ],
       "discovery_days": [
@@ -965,6 +948,10 @@
         [
           "2026-12-17",
           1
+        ],
+        [
+          "2026-12-18",
+          0
         ]
       ]
     },
@@ -976,10 +963,6 @@
       "growth": {},
       "matched": {},
       "launch_days": [
-        [
-          "2026-09-19",
-          0
-        ],
         [
           "2026-09-20",
           0
@@ -1335,6 +1318,10 @@
         [
           "2026-12-17",
           0
+        ],
+        [
+          "2026-12-18",
+          0
         ]
       ],
       "discovery_days": [
@@ -1381,6 +1368,10 @@
         [
           "2026-12-17",
           1
+        ],
+        [
+          "2026-12-18",
+          0
         ]
       ]
     }
@@ -1433,6 +1424,10 @@
     ],
     [
       "2026-12-17",
+      118937000
+    ],
+    [
+      "2026-12-18",
       118937000
     ]
   ],
@@ -1813,8 +1808,8 @@
       "users_display": "500K",
       "users": 500000,
       "rating": 4.4,
-      "ratings_display": "335",
-      "ratings_count": 335,
+      "ratings_display": "336",
+      "ratings_count": 336,
       "category": null,
       "published_date": null,
       "published_source": null,
@@ -1834,24 +1829,8 @@
       "category": null,
       "published_date": null,
       "published_source": null,
-      "updated": "December 17, 2026",
-      "version": "3.1.3",
-      "first_seen": "2026-12-06"
-    },
-    {
-      "id": "paponcgjfojgemddooebbgniglhkajkj",
-      "name": "Ambient light for YouTube™",
-      "url": "https://chromewebstore.google.com/detail/ambient-light-for-youtube/paponcgjfojgemddooebbgniglhkajkj",
-      "users_display": "2M",
-      "users": 2000000,
-      "rating": 4.9,
-      "ratings_display": "735",
-      "ratings_count": 735,
-      "category": null,
-      "published_date": null,
-      "published_source": null,
-      "updated": "November 15, 2025",
-      "version": "2.38.17",
+      "updated": "December 18, 2026",
+      "version": "3.1.4",
       "first_seen": "2026-12-06"
     },
     {
@@ -1868,6 +1847,22 @@
       "published_source": null,
       "updated": "November 22, 2026",
       "version": "4.0",
+      "first_seen": "2026-12-06"
+    },
+    {
+      "id": "paponcgjfojgemddooebbgniglhkajkj",
+      "name": "Ambient light for YouTube™",
+      "url": "https://chromewebstore.google.com/detail/ambient-light-for-youtube/paponcgjfojgemddooebbgniglhkajkj",
+      "users_display": "2M",
+      "users": 2000000,
+      "rating": 4.9,
+      "ratings_display": "736",
+      "ratings_count": 736,
+      "category": null,
+      "published_date": null,
+      "published_source": null,
+      "updated": "November 15, 2025",
+      "version": "2.38.17",
       "first_seen": "2026-12-06"
     },
     {
@@ -1999,22 +1994,6 @@
       "first_seen": "2026-12-06"
     },
     {
-      "id": "mndghaafpgiinfecbbbcppppiblmjepk",
-      "name": "Free Game Claimer: Epic, Steam, GOG, Prime",
-      "url": "https://chromewebstore.google.com/detail/free-game-claimer-epic-st/mndghaafpgiinfecbbbcppppiblmjepk",
-      "users_display": "40K",
-      "users": 40000,
-      "rating": 5.0,
-      "ratings_display": "1.5K",
-      "ratings_count": 1500,
-      "category": null,
-      "published_date": null,
-      "published_source": null,
-      "updated": "December 17, 2026",
-      "version": "4.3.1",
-      "first_seen": "2026-12-17"
-    },
-    {
       "id": "fdpohaocaechififmbbbbbknoalclacl",
       "name": "GoFullPage - Full Page Screen Capture",
       "url": "https://chromewebstore.google.com/detail/gofullpage-full-page-scre/fdpohaocaechififmbbbbbknoalclacl",
@@ -2031,20 +2010,20 @@
       "first_seen": "2026-12-08"
     },
     {
-      "id": "oppflpnigmhkldmdmmbnopidlhahanji",
-      "name": "Snake",
-      "url": "https://chromewebstore.google.com/detail/snake/oppflpnigmhkldmdmmbnopidlhahanji",
-      "users_display": "400K",
-      "users": 400000,
-      "rating": 4.5,
-      "ratings_display": "134",
-      "ratings_count": 134,
+      "id": "leinefcadopiegfdgjddoilofknckkgh",
+      "name": "Claude Project Downloader: Export Claude Projects, Files & Chats to ZIP/PDF",
+      "url": "https://chromewebstore.google.com/detail/claude-project-downloader/leinefcadopiegfdgjddoilofknckkgh",
+      "users_display": "10K",
+      "users": 10000,
+      "rating": 4.9,
+      "ratings_display": "47",
+      "ratings_count": 47,
       "category": null,
       "published_date": null,
       "published_source": null,
-      "updated": "August 8, 2026",
-      "version": "2.2.40",
-      "first_seen": "2026-12-10"
+      "updated": "December 16, 2026",
+      "version": "1.29.1",
+      "first_seen": "2026-12-08"
     },
     {
       "id": "cndibmoanboadcifjkjbdpjgfedanolh",
@@ -2063,20 +2042,36 @@
       "first_seen": "2026-12-06"
     },
     {
-      "id": "leinefcadopiegfdgjddoilofknckkgh",
-      "name": "Claude Project Downloader: Export Claude Projects, Files & Chats to ZIP/PDF",
-      "url": "https://chromewebstore.google.com/detail/claude-project-downloader/leinefcadopiegfdgjddoilofknckkgh",
-      "users_display": "10K",
-      "users": 10000,
-      "rating": 4.9,
-      "ratings_display": "45",
-      "ratings_count": 45,
+      "id": "mndghaafpgiinfecbbbcppppiblmjepk",
+      "name": "Free Game Claimer: Epic, Steam, GOG, Prime",
+      "url": "https://chromewebstore.google.com/detail/free-game-claimer-epic-st/mndghaafpgiinfecbbbcppppiblmjepk",
+      "users_display": "50K",
+      "users": 50000,
+      "rating": 5.0,
+      "ratings_display": "1.8K",
+      "ratings_count": 1800,
       "category": null,
       "published_date": null,
       "published_source": null,
-      "updated": "December 16, 2026",
-      "version": "1.29.1",
-      "first_seen": "2026-12-08"
+      "updated": "December 17, 2026",
+      "version": "4.3.1",
+      "first_seen": "2026-12-17"
+    },
+    {
+      "id": "mdanidgdpmkimeiiojknlnekblgmpdll",
+      "name": "Boomerang for Gmail",
+      "url": "https://chromewebstore.google.com/detail/boomerang-for-gmail/mdanidgdpmkimeiiojknlnekblgmpdll",
+      "users_display": "800K",
+      "users": 800000,
+      "rating": 4.9,
+      "ratings_display": "2.1K",
+      "ratings_count": 2100,
+      "category": null,
+      "published_date": null,
+      "published_source": null,
+      "updated": "November 9, 2026",
+      "version": "1.9.10",
+      "first_seen": "2026-12-09"
     }
   ],
   "verified_launch_count": 0,
