@@ -12,22 +12,14 @@
     "2026-12-15",
     "2026-12-16",
     "2026-12-17",
-    "2026-12-18"
+    "2026-12-18",
+    "2026-12-19"
   ],
   "growth": {
     "7": {
-      "baseline": "2026-12-11",
-      "matched": 37,
+      "baseline": "2026-12-12",
+      "matched": 36,
       "by_delta": [
-        {
-          "name": "Claude Project Downloader: Export Claude Projects, Files & Chats to ZIP/PDF",
-          "id": "leinefcadopiegfdgjddoilofknckkgh",
-          "category": "未知",
-          "users": 10000,
-          "delta": 1000,
-          "pct": 11.11,
-          "ratings_delta": 6
-        },
         {
           "name": "Sider: AI Sidebar with Chat & Browser Agent - ChatGPT, Claude, Gemini",
           "id": "difoiogjjojoaoomphldepapgpbgkhkb",
@@ -38,28 +30,10 @@
           "ratings_delta": 100
         },
         {
-          "name": "Grammarly: AI Writing Assistant and Grammar Checker App",
-          "id": "kbfnbcaeplbcioakkpcpgfkobkghlhen",
-          "category": "未知",
-          "users": 40000000,
-          "delta": 0,
-          "pct": 0.0,
-          "ratings_delta": 0
-        },
-        {
           "name": "Immersive Translate: AI Web, PDF & Video Translator",
           "id": "bpoadfkcbjbfhfodiogcnhhhpibjhbnh",
           "category": "未知",
           "users": 3000000,
-          "delta": 0,
-          "pct": 0.0,
-          "ratings_delta": 100
-        },
-        {
-          "name": "Quillbot: AI Writing Assistant with Humanizer, Paraphraser & AI Detector",
-          "id": "iidnbdjijdkbmajdffnidomddglmieko",
-          "category": "未知",
-          "users": 6000000,
           "delta": 0,
           "pct": 0.0,
           "ratings_delta": 100
@@ -179,7 +153,7 @@
           "users": 100000,
           "delta": 0,
           "pct": 0.0,
-          "ratings_delta": 0
+          "ratings_delta": 2
         },
         {
           "name": "Beni - Find it Secondhand",
@@ -242,7 +216,7 @@
           "users": 100000,
           "delta": 0,
           "pct": 0.0,
-          "ratings_delta": 1
+          "ratings_delta": 2
         },
         {
           "name": "Helix Fruit Jump Arcade Game",
@@ -351,19 +325,28 @@
           "delta": -1000,
           "pct": -14.29,
           "ratings_delta": 0
+        },
+        {
+          "name": "Grammarly: AI Writing Assistant and Grammar Checker App",
+          "id": "kbfnbcaeplbcioakkpcpgfkobkghlhen",
+          "category": "未知",
+          "users": 39000000,
+          "delta": -1000000,
+          "pct": -2.5,
+          "ratings_delta": 0
+        },
+        {
+          "name": "Quillbot: AI Writing Assistant with Humanizer, Paraphraser & AI Detector",
+          "id": "iidnbdjijdkbmajdffnidomddglmieko",
+          "category": "未知",
+          "users": 5000000,
+          "delta": -1000000,
+          "pct": -16.67,
+          "ratings_delta": 100
         }
       ],
       "by_pct": [
         {
-          "name": "Claude Project Downloader: Export Claude Projects, Files & Chats to ZIP/PDF",
-          "id": "leinefcadopiegfdgjddoilofknckkgh",
-          "category": "未知",
-          "users": 10000,
-          "delta": 1000,
-          "pct": 11.11,
-          "ratings_delta": 6
-        },
-        {
           "name": "Sider: AI Sidebar with Chat & Browser Agent - ChatGPT, Claude, Gemini",
           "id": "difoiogjjojoaoomphldepapgpbgkhkb",
           "category": "未知",
@@ -373,28 +356,10 @@
           "ratings_delta": 100
         },
         {
-          "name": "Grammarly: AI Writing Assistant and Grammar Checker App",
-          "id": "kbfnbcaeplbcioakkpcpgfkobkghlhen",
-          "category": "未知",
-          "users": 40000000,
-          "delta": 0,
-          "pct": 0.0,
-          "ratings_delta": 0
-        },
-        {
           "name": "Immersive Translate: AI Web, PDF & Video Translator",
           "id": "bpoadfkcbjbfhfodiogcnhhhpibjhbnh",
           "category": "未知",
           "users": 3000000,
-          "delta": 0,
-          "pct": 0.0,
-          "ratings_delta": 100
-        },
-        {
-          "name": "Quillbot: AI Writing Assistant with Humanizer, Paraphraser & AI Detector",
-          "id": "iidnbdjijdkbmajdffnidomddglmieko",
-          "category": "未知",
-          "users": 6000000,
           "delta": 0,
           "pct": 0.0,
           "ratings_delta": 100
@@ -514,7 +479,7 @@
           "users": 100000,
           "delta": 0,
           "pct": 0.0,
-          "ratings_delta": 0
+          "ratings_delta": 2
         },
         {
           "name": "Beni - Find it Secondhand",
@@ -577,7 +542,7 @@
           "users": 100000,
           "delta": 0,
           "pct": 0.0,
-          "ratings_delta": 1
+          "ratings_delta": 2
         },
         {
           "name": "Helix Fruit Jump Arcade Game",
@@ -679,6 +644,15 @@
           "ratings_delta": 0
         },
         {
+          "name": "Grammarly: AI Writing Assistant and Grammar Checker App",
+          "id": "kbfnbcaeplbcioakkpcpgfkobkghlhen",
+          "category": "未知",
+          "users": 39000000,
+          "delta": -1000000,
+          "pct": -2.5,
+          "ratings_delta": 0
+        },
+        {
           "name": "Faircado - Second hand shopping",
           "id": "gngckpdhcngilcedefiiiapkhocojghm",
           "category": "未知",
@@ -686,17 +660,26 @@
           "delta": -1000,
           "pct": -14.29,
           "ratings_delta": 0
+        },
+        {
+          "name": "Quillbot: AI Writing Assistant with Humanizer, Paraphraser & AI Detector",
+          "id": "iidnbdjijdkbmajdffnidomddglmieko",
+          "category": "未知",
+          "users": 5000000,
+          "delta": -1000000,
+          "pct": -16.67,
+          "ratings_delta": 100
         }
       ]
     },
     "30": {
-      "baseline": "2026-11-18",
+      "baseline": "2026-11-19",
       "matched": 0,
       "by_delta": [],
       "by_pct": []
     },
     "90": {
-      "baseline": "2026-09-19",
+      "baseline": "2026-09-20",
       "matched": 0,
       "by_delta": [],
       "by_pct": []
@@ -709,16 +692,12 @@
         "未知": 5
       },
       "growth": {
-        "未知": 0
+        "未知": -2001000
       },
       "matched": {
-        "未知": 37
+        "未知": 36
       },
       "launch_days": [
-        [
-          "2026-12-12",
-          0
-        ],
         [
           "2026-12-13",
           0
@@ -742,13 +721,13 @@
         [
           "2026-12-18",
           0
+        ],
+        [
+          "2026-12-19",
+          0
         ]
       ],
       "discovery_days": [
-        [
-          "2026-12-12",
-          0
-        ],
         [
           "2026-12-13",
           0
@@ -772,6 +751,10 @@
         [
           "2026-12-18",
           0
+        ],
+        [
+          "2026-12-19",
+          0
         ]
       ]
     },
@@ -783,10 +766,6 @@
       "growth": {},
       "matched": {},
       "launch_days": [
-        [
-          "2026-11-19",
-          0
-        ],
         [
           "2026-11-20",
           0
@@ -902,6 +881,10 @@
         [
           "2026-12-18",
           0
+        ],
+        [
+          "2026-12-19",
+          0
         ]
       ],
       "discovery_days": [
@@ -952,6 +935,10 @@
         [
           "2026-12-18",
           0
+        ],
+        [
+          "2026-12-19",
+          0
         ]
       ]
     },
@@ -963,10 +950,6 @@
       "growth": {},
       "matched": {},
       "launch_days": [
-        [
-          "2026-09-20",
-          0
-        ],
         [
           "2026-09-21",
           0
@@ -1322,6 +1305,10 @@
         [
           "2026-12-18",
           0
+        ],
+        [
+          "2026-12-19",
+          0
         ]
       ],
       "discovery_days": [
@@ -1371,6 +1358,10 @@
         ],
         [
           "2026-12-18",
+          0
+        ],
+        [
+          "2026-12-19",
           0
         ]
       ]
@@ -1429,6 +1420,10 @@
     [
       "2026-12-18",
       118937000
+    ],
+    [
+      "2026-12-19",
+      116937000
     ]
   ],
   "cohort": 28,
@@ -1445,16 +1440,16 @@
       "category": null,
       "published_date": null,
       "published_source": null,
-      "updated": "December 17, 2026",
-      "version": "5.35.11",
+      "updated": "December 18, 2026",
+      "version": "5.35.12",
       "first_seen": "2026-12-06"
     },
     {
       "id": "kbfnbcaeplbcioakkpcpgfkobkghlhen",
       "name": "Grammarly: AI Writing Assistant and Grammar Checker App",
       "url": "https://chromewebstore.google.com/detail/grammarly-ai-writing-assi/kbfnbcaeplbcioakkpcpgfkobkghlhen",
-      "users_display": "40M",
-      "users": 40000000,
+      "users_display": "39M",
+      "users": 39000000,
       "rating": 3.8,
       "ratings_display": "43.2K",
       "ratings_count": 43200,
@@ -1471,7 +1466,7 @@
       "url": "https://chromewebstore.google.com/detail/immersive-translate-ai-we/bpoadfkcbjbfhfodiogcnhhhpibjhbnh",
       "users_display": "3M",
       "users": 3000000,
-      "rating": 4.6,
+      "rating": 4.5,
       "ratings_display": "3.4K",
       "ratings_count": 3400,
       "category": null,
@@ -1485,8 +1480,8 @@
       "id": "iidnbdjijdkbmajdffnidomddglmieko",
       "name": "Quillbot: AI Writing Assistant with Humanizer, Paraphraser & AI Detector",
       "url": "https://chromewebstore.google.com/detail/quillbot-ai-writing-assis/iidnbdjijdkbmajdffnidomddglmieko",
-      "users_display": "6M",
-      "users": 6000000,
+      "users_display": "5M",
+      "users": 5000000,
       "rating": 4.7,
       "ratings_display": "6.3K",
       "ratings_count": 6300,
@@ -1541,8 +1536,8 @@
       "category": null,
       "published_date": null,
       "published_source": null,
-      "updated": "December 17, 2026",
-      "version": "19.10.0",
+      "updated": "December 18, 2026",
+      "version": "19.10.1",
       "first_seen": "2026-12-06"
     },
     {
@@ -1696,8 +1691,8 @@
       "users_display": "100K",
       "users": 100000,
       "rating": 4.6,
-      "ratings_display": "25",
-      "ratings_count": 25,
+      "ratings_display": "27",
+      "ratings_count": 27,
       "category": null,
       "published_date": null,
       "published_source": null,
@@ -1765,7 +1760,7 @@
       "category": null,
       "published_date": null,
       "published_source": null,
-      "updated": "December 17, 2026",
+      "updated": "December 18, 2026",
       "version": "7.9.0",
       "first_seen": "2026-12-06"
     },
@@ -1824,8 +1819,8 @@
       "users_display": "100K",
       "users": 100000,
       "rating": 4.2,
-      "ratings_display": "220",
-      "ratings_count": 220,
+      "ratings_display": "221",
+      "ratings_count": 221,
       "category": null,
       "published_date": null,
       "published_source": null,
@@ -1863,6 +1858,22 @@
       "published_source": null,
       "updated": "November 15, 2025",
       "version": "2.38.17",
+      "first_seen": "2026-12-06"
+    },
+    {
+      "id": "ijkmjnaahlnmdjjlbhbjbhlnmadmmlgg",
+      "name": "2048",
+      "url": "https://chromewebstore.google.com/detail/2048/ijkmjnaahlnmdjjlbhbjbhlnmadmmlgg",
+      "users_display": "300K",
+      "users": 300000,
+      "rating": 4.8,
+      "ratings_display": "2K",
+      "ratings_count": 2000,
+      "category": null,
+      "published_date": null,
+      "published_source": null,
+      "updated": "October 22, 2026",
+      "version": "1.1.0.54",
       "first_seen": "2026-12-06"
     },
     {
@@ -1946,6 +1957,22 @@
       "first_seen": "2026-12-08"
     },
     {
+      "id": "leinefcadopiegfdgjddoilofknckkgh",
+      "name": "Claude Project Downloader: Export Claude Projects, Files & Chats to ZIP/PDF",
+      "url": "https://chromewebstore.google.com/detail/claude-project-downloader/leinefcadopiegfdgjddoilofknckkgh",
+      "users_display": "10K",
+      "users": 10000,
+      "rating": 4.9,
+      "ratings_display": "48",
+      "ratings_count": 48,
+      "category": null,
+      "published_date": null,
+      "published_source": null,
+      "updated": "December 18, 2026",
+      "version": "1.29.3",
+      "first_seen": "2026-12-08"
+    },
+    {
       "id": "ofpnmcalabcbjgholdjcjblkibolbppb",
       "name": "Monica: All-In-One AI Assist & Smartest AI Agent",
       "url": "https://chromewebstore.google.com/detail/monica-all-in-one-ai-assi/ofpnmcalabcbjgholdjcjblkibolbppb",
@@ -2010,22 +2037,6 @@
       "first_seen": "2026-12-08"
     },
     {
-      "id": "leinefcadopiegfdgjddoilofknckkgh",
-      "name": "Claude Project Downloader: Export Claude Projects, Files & Chats to ZIP/PDF",
-      "url": "https://chromewebstore.google.com/detail/claude-project-downloader/leinefcadopiegfdgjddoilofknckkgh",
-      "users_display": "10K",
-      "users": 10000,
-      "rating": 4.9,
-      "ratings_display": "47",
-      "ratings_count": 47,
-      "category": null,
-      "published_date": null,
-      "published_source": null,
-      "updated": "December 16, 2026",
-      "version": "1.29.1",
-      "first_seen": "2026-12-08"
-    },
-    {
       "id": "cndibmoanboadcifjkjbdpjgfedanolh",
       "name": "BetterCampus (prev. BetterCanvas)",
       "url": "https://chromewebstore.google.com/detail/bettercampus-prev-betterc/cndibmoanboadcifjkjbdpjgfedanolh",
@@ -2040,22 +2051,6 @@
       "updated": "December 10, 2026",
       "version": "10.1.1",
       "first_seen": "2026-12-06"
-    },
-    {
-      "id": "mndghaafpgiinfecbbbcppppiblmjepk",
-      "name": "Free Game Claimer: Epic, Steam, GOG, Prime",
-      "url": "https://chromewebstore.google.com/detail/free-game-claimer-epic-st/mndghaafpgiinfecbbbcppppiblmjepk",
-      "users_display": "50K",
-      "users": 50000,
-      "rating": 5.0,
-      "ratings_display": "1.8K",
-      "ratings_count": 1800,
-      "category": null,
-      "published_date": null,
-      "published_source": null,
-      "updated": "December 17, 2026",
-      "version": "4.3.1",
-      "first_seen": "2026-12-17"
     },
     {
       "id": "mdanidgdpmkimeiiojknlnekblgmpdll",
